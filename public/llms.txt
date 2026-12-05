@@ -10,4 +10,4 @@
 - 문의: 윤제우 CSO, 003@icloudhospital.com, 010-6735-5659
 
 ## 인사이트
-- [병원 홈페이지를 만들어도 환자가 늘지 않는 3가지 이유](/insights/why-hospital-website-brings-no-patients/): 홈페이지 제작 계약에는 유입 숫자가 없습니다. 검색의 69%가 클릭 없이 끝나는 지금, 병원 홈페이지가 유입을 만들지 못하는 구조적 이유 3가지와 점검 방법.
+- [병원 홈페이지를 만들어도 환자가 늘지 않는 3가지 이유](https://www.iflowsite.com/insights/why-hospital-website-brings-no-patients/): 홈페이지 제작 계약에는 유입 숫자가 없습니다. 검색의 69%가 클릭 없이 끝나는 지금, 병원 홈페이지가 유입을 만들지 못하는 구조적 이유 3가지와 점검 방법.
