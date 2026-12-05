@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowSite 2.0 | 网站时代已经结束：把搜索点击目标写进合同的医院引流站点</title>
+<meta name="description" content="CloudHospital 的 FlowSite 2.0 将医院官网、SEO、GEO 与即时通讯咨询整合为一体，并把年度搜索点击目标（5,000~13,334 次）写进合同。未达标则免订阅费继续运营直至达标。面向韩国市场，每月 83 万韩元起。">
+<meta name="keywords" content="FlowSite, 韩国医院官网, 医院SEO, GEO, 生成式引擎优化, AI搜索优化, 韩国医院营销, CloudHospital">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="FlowSite 2.0 by CloudHospital">
+<meta property="og:title" content="网站时代已经结束。现在是 FlowSite。">
+<meta property="og:description" content="把流量目标写进合同，未达标则免费运营直至达标。">
+<meta name="theme-color" content="#031A65">
+<!--CANONICAL-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/700.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "FlowSite 2.0", "inLanguage": "zh-Hans", "description": "面向韩国市场的医院专用引流站点，整合官网、SEO、GEO 与即时通讯咨询，并在合同中写明年度搜索点击目标。未达标则免订阅费继续运营直至达标。", "areaServed": "KR", "audience": {"@type": "Audience", "audienceType": "医院、诊所院长"}, "provider": {"@type": "Organization", "name": "CloudHospital", "url": "https://icloudhospital.com"}, "offers": [{"@type": "Offer", "name": "Economy-KR", "price": "830000", "priceCurrency": "KRW"}, {"@type": "Offer", "name": "Standard-KR", "price": "1250000", "priceCurrency": "KRW"}, {"@type": "Offer", "name": "Premium-KR", "price": "1600000", "priceCurrency": "KRW"}]}</script>
+<style>
+:root{--navy:#031A65;--blue:#295AFE;--mint:#7EE2CE;--coral:#FF6B6B;--ground:#F5F7FC;--surface:#fff;--panel:#EDF2FC;--b300:#7EA1FE;--b200:#C8D5F6;--muted:#485990;--pos:#138A6E;--neg:#C2373C}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard Variable",Pretendard,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--ground);color:var(--navy);line-height:1.6;font-weight:400;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.en{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:800;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.alt{background:#fff}
+.alt .card{background:var(--ground)}
+.alt .card.inv{background:var(--navy)}
+.eyebrow{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:700;color:var(--blue);font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow:before{content:"";display:block;width:40px;height:3px;background:var(--blue);margin-bottom:14px}
+h2{font-size:clamp(28px,4.4vw,44px);font-weight:800;line-height:1.25;letter-spacing:-.02em}
+h2 b{color:var(--blue);font-weight:800}
+.sub{color:var(--muted);font-size:clamp(16px,1.8vw,19px);margin-top:14px;max-width:780px}
+.grid{display:grid;gap:16px;margin-top:40px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border-radius:16px;padding:28px}
+.card.inv{background:var(--navy);color:#fff}
+.card.inv .stat{color:var(--mint)}
+.card.inv p{color:#C8D5F6}
+.label{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.card.inv .label{color:var(--mint)}
+.stat{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,52px);line-height:1.1;color:var(--blue);margin:8px 0 10px;letter-spacing:-.02em}
+.stat small{font-size:.45em;font-weight:800}
+.card h3{font-size:19px;font-weight:800;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+.cap{font-size:12.5px;color:var(--muted);margin-top:14px;opacity:.85}
+.pill{display:inline-block;background:var(--mint);color:var(--navy);font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;letter-spacing:.02em}
+.bar{background:var(--navy);color:#fff;border-radius:16px;padding:22px 28px;margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-weight:700;font-size:16px}
+.bar em{font-style:normal;color:var(--mint);font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;padding:16px 28px;border-radius:12px;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.mint{background:var(--mint);color:var(--navy)}
+.btn.line{border-color:rgba(255,255,255,.45);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.brand .en{font-size:22px}
+.brand .en i{font-style:normal;color:var(--mint)}
+.brand span{font-size:12px;color:var(--b200);font-weight:700}
+nav ul{display:flex;gap:24px;list-style:none;font-size:14.5px;font-weight:700;color:var(--b200)}
+nav ul a:hover{color:#fff}
+nav .btn{padding:10px 18px;font-size:14px}
+.lang{display:flex;gap:12px;font-size:13px;font-weight:700;color:var(--b200)}
+.lang a:hover{color:#fff}
+.hero{background:var(--navy);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-220px;top:-160px;width:720px;height:720px;border-radius:50%;border:1px solid rgba(126,162,254,.22);box-shadow:0 0 0 90px rgba(126,162,254,.05),0 0 0 180px rgba(126,162,254,.04);pointer-events:none}
+.tag{display:inline-block;border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;letter-spacing:.06em;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,6.6vw,78px);font-weight:800;line-height:1.14;letter-spacing:-.03em;position:relative;z-index:1}
+.hero h1 span{display:block}
+.hero h1 .c{color:var(--coral)}
+.hero h1 .m{color:var(--mint)}
+.hero .lead{font-size:clamp(17px,2vw,21px);color:#C8D5F6;max-width:700px;margin:26px 0 36px;position:relative;z-index:1}
+.hero .lead strong{color:#fff;font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+.hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px;position:relative;z-index:1}
+.hstats div{border-top:1px solid rgba(255,255,255,.22);padding-top:18px}
+.hstats .stat{color:var(--mint);font-size:clamp(28px,4vw,46px)}
+.hstats p{color:#C8D5F6;font-size:14.5px}
+/* evolve */
+.evo{display:grid;grid-template-columns:1fr 56px 1.15fr;margin-top:16px;align-items:stretch}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:34px;font-weight:800}
+.big{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:800;font-size:clamp(52px,8vw,92px);line-height:1;color:var(--blue);letter-spacing:-.03em;margin:10px 0 14px}
+.card.inv .big{color:var(--mint);font-size:clamp(40px,6vw,68px)}
+/* matrix */
+.mx{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:40px}
+.mxg{display:grid;grid-template-columns:28px 1fr 1fr;grid-template-rows:1fr 1fr 28px;gap:10px;min-height:460px}
+.mxg .y{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12.5px;font-weight:700;color:var(--muted);text-align:center}
+.mxg .x{font-size:12.5px;font-weight:700;color:var(--muted);grid-column:2/4;display:flex;justify-content:space-between;align-items:center}
+.cell{background:var(--ground);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center}
+.cell.on{background:var(--panel)}
+.chip{background:#fff;border-radius:10px;padding:12px 18px;font-weight:800;font-size:15.5px}
+.chip small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.chip.me{background:var(--navy);color:var(--mint);padding:22px 26px;font-family:Outfit,"Pretendard Variable",sans-serif;font-size:21px}
+.chip.me small{color:#fff;font-family:"Pretendard Variable",sans-serif}
+.empty{color:var(--b300);font-weight:700;font-size:14px}
+.side{display:grid;gap:16px}
+/* only */
+.only .card{display:flex;gap:18px}
+.only .n{font-family:Outfit;font-weight:800;font-size:28px;color:var(--b300);line-height:1.1;min-width:42px}
+.only .why{margin-top:10px;font-size:13.5px;color:var(--navy);font-weight:700}
+.only .why span{color:var(--neg)}
+table{width:100%;border-collapse:collapse;background:var(--surface);font-size:15px;min-width:760px}
+th{background:var(--navy);color:#fff;font-weight:700;padding:16px 16px;text-align:left;font-size:14.5px}
+th.hl{background:var(--blue)}
+td{padding:15px 16px;border-top:1px solid var(--panel);color:var(--muted);vertical-align:top}
+tr:nth-child(odd) td{background:#F8FAFE}
+td:first-child{color:var(--navy);font-weight:800;white-space:nowrap}
+td.hl{color:#fff;font-weight:800;background:var(--navy)!important;border-top-color:rgba(255,255,255,.12)}
+td.hl.k{color:var(--mint)}
+.no{color:var(--neg)}
+.tw{overflow-x:auto;margin-top:40px;border-radius:16px}
+.price .won{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:800;font-size:44px;color:var(--blue);line-height:1.1;margin-top:10px}
+.price .inv .won{color:var(--mint)}
+.price .won small{font-size:17px}
+.price dl{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:10px 14px;font-size:15px}
+.price dt{color:var(--muted)}.price dd{text-align:right;font-weight:800}
+.price .inv dt{color:var(--b200)}
+.price hr{border:0;border-top:1px solid var(--panel);margin:20px 0 0}
+.price .inv hr{border-color:rgba(255,255,255,.16)}
+.incl{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px;margin-top:8px}
+.incl li{font-size:15.5px;color:var(--muted);padding-left:24px;position:relative}
+.incl li:before{content:"✓";position:absolute;left:0;color:var(--pos);font-weight:800}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 22px}
+.seg button{font:inherit;font-weight:800;font-size:14.5px;padding:12px 6px;border-radius:10px;border:2px solid var(--panel);background:var(--surface);color:var(--muted);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.fld{margin-bottom:20px}
+.fld label{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:8px}
+.fld output{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:800;color:var(--blue)}
+input[type=range]{width:100%;accent-color:var(--blue);height:28px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+.res .stat{font-size:clamp(28px,3.6vw,40px);margin:4px 0 0}
+.steps .n{font-family:Outfit;font-weight:800;color:var(--b300);font-size:15px;letter-spacing:.1em}
+.posts a{display:block}
+.posts time{font-family:Outfit,"Pretendard Variable",sans-serif;font-weight:700;font-size:13px;color:var(--blue);letter-spacing:.06em}
+.posts h3{margin-top:8px;line-height:1.4}
+.more{display:inline-block;margin-top:24px;font-weight:800;color:var(--blue)}
+details{background:var(--ground);border-radius:14px;padding:0 24px;margin-top:10px}
+summary{cursor:pointer;font-weight:800;font-size:17px;padding:20px 28px 20px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:16px;font-family:Outfit;font-size:26px;color:var(--blue)}
+details[open] summary:after{content:"–"}
+details p{color:var(--muted);padding:0 0 22px;font-size:15.5px}
+.final{background:var(--navy);color:#fff}
+.final h2 b{color:var(--mint)}
+.final .sub{color:#C8D5F6}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.contact a,.contact div{border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:24px;display:block}
+.contact .label{color:var(--mint)}
+.contact strong{display:block;font-size:20px;font-weight:800;margin-top:6px}
+footer{background:#021247;color:var(--b200);font-size:12.5px;padding:28px 0 96px}
+footer p+p{margin-top:6px}
+.mcta{display:none}
+@media(max-width:860px){
+section{padding:64px 0}
+nav ul,nav .btn{display:none}
+.g2,.g3,.g4,.calc,.contact,.mx{grid-template-columns:1fr}
+.hstats{grid-template-columns:1fr;gap:4px;margin-top:44px}
+.evo{grid-template-columns:1fr}
+.evo .arrow{transform:rotate(90deg);padding:6px 0}
+.mxg{min-height:420px}
+.chip{font-size:14px;padding:10px 12px}
+.chip.me{font-size:17px;padding:16px 14px}
+.incl{grid-template-columns:1fr}
+.mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding:10px 12px;gap:8px;border-top:1px solid rgba(255,255,255,.15)}
+.mcta .btn{flex:1;padding:13px 8px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="主菜单">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="en">Flow<i>Site</i> 2.0</span><span>by CloudHospital</span></a>
+    <ul>
+      <li><a href="#declare">宣言</a></li>
+      <li><a href="#only">竞争优势</a></li>
+      <li><a href="#compare">对比</a></li>
+      <li><a href="#price">价格与点击目标</a></li>
+      <li><a href="#calc">盈亏测算</a></li>
+      <li><a href="/insights/">洞察（韩文）</a></li>
+    </ul>
+    <div class="lang"><a href="/">KO</a><a href="/en/">EN</a><a href="/zh/">中文</a></div>
+    <a class="btn mint" href="#contact">申请免费诊断</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="tag">FLOWSITE 2.0 · 2027 LAUNCH · by CloudHospital</div>
+    <h1><span class="c">网站时代已经结束。</span><span class="m">现在是 FlowSite。</span></h1>
+    <p class="lead">网站在交付那天就结束了。FlowSite <strong>把年度搜索点击目标写进合同</strong>，未达标则<strong>免订阅费继续运营</strong>直至达标。这套技术先在海外搜索流量中得到验证，再为韩国本土医院重新打造。</p>
+    <div class="cta">
+      <a class="btn mint" href="#contact">免费诊断本院搜索与 AI 曝光</a>
+      <a class="btn line" href="#only">这份合同独有的 6 项</a>
+    </div>
+    <div class="hstats">
+      <div><div class="stat">13,334<small>次</small></div><p>年度搜索点击目标（Premium-KR，写入合同）</p></div>
+      <div><div class="stat">1,440<small>韩元</small></div><p>单次点击折算成本（年费 ÷ 年度点击目标，Premium-KR）</p></div>
+      <div><div class="stat">0<small>韩元</small></div><p>未达标时，直至达标为止的额外订阅费</p></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="declare">
+  <div class="wrap">
+    <div class="eyebrow">01 · 宣言</div>
+    <h2>我们不是网站。<b>我们是 FlowSite。</b></h2>
+    <p class="sub">网站的工作在交付当天结束；FlowSite 的工作从患者流量开始流动时才开始。</p>
+    <div class="grid g3">
+      <div class="card"><div class="label">网站</div><h3 style="margin-top:8px">用来展示的地方</h3><p>交付当天工作即告结束。患者是否到来，合同里只字未提。</p></div>
+      <div class="card"><div class="label">博客</div><h3 style="margin-top:8px">必须持续更新才能维持</h3><p>买的是发文篇数，带来多少流量并不在合同里。</p></div>
+      <div class="card inv"><div class="label">FLOWSITE 2.0</div><h3 style="margin-top:8px">流量流动的地方</h3><p>官网、博客、SEO、GEO、AI 咨询一体运转，并把年度搜索点击目标写进合同。</p></div>
+    </div>
+    <div class="evo">
+      <div class="card"><div class="label">STEP 1 · 先在海外验证</div><div class="big">80万</div><h3>CloudHospital 海外平台访客</h3><p>靠搜索而非广告实现。约 78% 流量来自自然搜索，付费搜索为 0%。</p><p class="cap">80万：2025 年，CloudHospital 自行统计 · 78%：Similarweb，2026 年 9 月，桌面端</p></div>
+      <div class="arrow">→</div>
+      <div class="card inv"><div class="label">STEP 2 · 为韩国本土开发</div><div class="big">FlowSite 2.0</div><h3>韩国医院专用的引流站点</h3><p>把通过搜索吸引海外患者的技术，针对韩语搜索和韩国本土 AI 搜索重新打造。院长专注诊疗，流量运营 12 个月由我们负责。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">02 · 为什么是现在</div>
+    <h2>患者和医生，<b>都已经先问 AI。</b></h2>
+    <p class="sub">看完搜索结果页就结束的比例，一年内从 56% 升至 69%。AI 读不懂的官网，连比较对象都算不上。</p>
+    <div style="margin-top:28px"><span class="pill">不在 AI 候选中 = 不被比较</span></div>
+    <div class="grid g4" style="margin-top:20px">
+      <div class="card"><div class="label">零点击结束的谷歌搜索</div><div class="stat">69<small>%</small></div><p>2024 年 56% → 2025 年 69%。用户在结果页看到答案就离开。</p></div>
+      <div class="card"><div class="label">对选择医生影响最大的渠道</div><div class="stat">AI 36<small>%</small></div><p>高于谷歌搜索 34% 和医生推荐 32%。美国成年人 992 名，2026 年 4 月。</p></div>
+      <div class="card"><div class="label">AI 推荐医院的信息量</div><div class="stat">12<small>倍</small></div><p>被推荐者平均 133 条，未被推荐者 11 条。</p></div>
+      <div class="card inv"><div class="label">韩国医院、诊所医生的 AI 使用率</div><div class="stat">63<small>%</small></div><p>近一个月使用率一年内从 31% 升至 63%。医生在用，患者同样在用。</p></div>
+    </div>
+    <div class="bar"><span>AI 引荐访问转化率 <em>1.34%</em>，普通访问 0.55%</span><span>ChatGPT 健康咨询 <em>10 次中有 7 次</em>发生在门诊时间之外</span></div>
+    <p class="cap">来源：CloudHospital《Code Red, Golden Hour》(2026) 引用数据，基于海外用户调查，韩国本土数值可能不同 · 医生 AI 使用率：Medigate 对 1,380 名医院、诊所医生的调查（2026 年 7 月发布）</p>
+  </div>
+</section>
+
+<section id="position">
+  <div class="wrap">
+    <div class="eyebrow">03 · 定位</div>
+    <h2>承诺流量并运营到底，<b>这个位置一直是空的。</b></h2>
+    <p class="sub">院长只问两个问题：患者真的会来吗？上线之后谁负责？</p>
+    <div class="mx">
+      <div class="card">
+        <div style="text-align:right;margin-bottom:14px"><span class="pill">承诺 + 运营 = FLOWSITE</span></div>
+        <div class="mxg" role="img" aria-label="定位矩阵。纵轴为流量目标是否写入合同，横轴为交付即结束与持续运营。FlowSite 2.0 位于同时满足流量承诺和持续运营的位置；普通医院官网无承诺且交付即结束；博客代运营和搜索广告有运营但无承诺。">
+          <div class="y" style="grid-row:1">流量目标写入合同 →</div>
+          <div class="cell"><span class="empty">空白位置</span></div>
+          <div class="cell on"><div class="chip me">FlowSite 2.0<small>流量承诺 + 12 个月运营</small></div></div>
+          <div class="y" style="grid-row:2">无流量承诺</div>
+          <div class="cell"><div class="chip">普通医院官网<small>交付即结束</small></div></div>
+          <div class="cell"><div class="chip">博客代运营<small>有运营，无承诺</small></div><div class="chip">搜索广告<small>一停投流量归零</small></div></div>
+          <div></div>
+          <div class="x"><span>← 交付即结束</span><span>持续运营 →</span></div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="card"><div class="label">写入合同的年度搜索点击</div><div class="stat" style="font-size:clamp(28px,3.4vw,40px)">5,000~13,334<small>次</small></div><p>按套餐：5,000 · 8,823 · 13,334 次</p></div>
+        <div class="card"><div class="label">单次点击折算成本</div><div class="stat" style="font-size:clamp(28px,3.4vw,40px)">1,440~1,992<small>韩元</small></div><p>请直接与贵院目前的搜索广告点击单价比较。</p></div>
+        <div class="card inv"><div class="label">如果未达标</div><div class="stat" style="font-size:clamp(28px,3.4vw,40px)">订阅费 0 韩元</div><p>免费持续运营，直至达标。</p></div>
+      </div>
+    </div>
+    <p class="cap">点击以 Google Search Console 搜索点击为准（GA4 交叉验证），自对接日起累计 12 个月 · 矩阵为基于一般交易惯例的概念图</p>
+  </div>
+</section>
+
+<section id="only" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">04 · 竞争优势</div>
+    <h2>建站公司无法照搬的原因：<b>我们是长期运营流量的公司，而不是做页面的公司。</b></h2>
+    <p class="sub">如果有哪家公司把下面 6 项全部写进同一份合同，您大可与其签约。拿到报价单时，请原样问这 6 个问题。</p>
+    <div class="grid g2 only">
+      <div class="card"><div class="n">01</div><div><h3>把流量数字写进合同</h3><p>年度搜索点击 5,000 · 8,823 · 13,334 次。合同指标不是交付日期或发文篇数，而是真正进入医院的点击。</p><p class="why">通常的建站、代运营合同 <span>→ 无流量指标条款</span></p></div></div>
+      <div class="card"><div class="n">02</div><div><h3>未达标的成本由我们承担</h3><p>12 个月累计未达标时，免订阅费继续 SEO、GEO 运营和更新，直至达标。</p><p class="why">通常的建站、代运营合同 <span>→ 由医院承担</span></p></div></div>
+      <div class="card"><div class="n">03</div><div><h3>有靠搜索做出流量的自有实绩</h3><p>CloudHospital 平台约 78% 流量来自自然搜索，付费搜索为 0%。在为别人建站之前，先用自己的平台证明。</p><p class="why">依据 <span style="color:var(--muted)">→ Similarweb，2026 年 9 月，桌面端</span></p></div></div>
+      <div class="card"><div class="n">04</div><div><h3>把医院登记到自有医疗平台</h3><p>医疗类 AI 引用有 52.6% 来自目录和列表平台，而非医院官网。FlowSite 同时推进官网与平台登记。</p><p class="why">建站公司 <span>→ 没有自有医疗平台</span></p></div></div>
+      <div class="card"><div class="n">05</div><div><h3>连接流量之后的下一步</h3><p>官网咨询直接接入医院在用的即时通讯工具，并通过 Synolink Inbox 在同一界面管理门诊时间外的咨询。</p><p class="why">通常的官网 <span>→ 咨询表单、电话号码</span></p></div></div>
+      <div class="card"><div class="n">06</div><div><h3>GEO 与医疗广告审核是标配</h3><p>把医生、诊疗、费用信息做成 AI 可读的结构，并将依据韩国《医疗法》第 56 条的用语审核纳入运营。不另行报价。</p><p class="why">通常的建站、代运营合同 <span>→ 另行作业、另行收费</span></p></div></div>
+    </div>
+    <p class="cap">其他方式以一般交易惯例为准，因公司和合同而异 · 52.6%：CloudHospital《Code Red, Golden Hour》(2026) 引用数据，海外调查 · Synolink Inbox 按使用量另行计费</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <div class="eyebrow">05 · 与现有方式对比</div>
+    <h2>别人以交付结束，<b>我们用流量证明。</b></h2>
+    <p class="sub">与医院目前花钱的三种方式按相同项目对比。</p>
+    <div class="tw">
+    <table>
+      <thead><tr><th scope="col">对比项目</th><th scope="col">普通医院官网</th><th scope="col">博客营销代运营</th><th scope="col">搜索广告</th><th scope="col" class="hl">FlowSite 2.0</th></tr></thead>
+      <tbody>
+        <tr><td>医院买到的是什么</td><td>设计与页面</td><td>发文篇数</td><td>广告点击</td><td class="hl k">12 个月搜索点击</td></tr>
+        <tr><td>费用结构</td><td>一次性建站费 + 维护费</td><td>月度代运营费</td><td>按点击计费</td><td class="hl">每月固定 83万~160万韩元</td></tr>
+        <tr><td>流量目标写入合同</td><td class="no">通常没有</td><td class="no">通常没有</td><td>不适用</td><td class="hl k">明确写入：年 5,000~13,334 次</td></tr>
+        <tr><td>未达标时</td><td class="no">由医院承担</td><td class="no">由医院承担</td><td>不适用</td><td class="hl k">免费运营直至达标</td></tr>
+        <tr><td>AI 搜索（GEO）应对</td><td>另行作业</td><td>另行作业</td><td>不适用</td><td class="hl">标配</td></tr>
+        <tr><td>修改与更新</td><td>按次收费</td><td>不适用</td><td>不适用</td><td class="hl">包含在订阅内</td></tr>
+        <tr><td>成效确认</td><td class="no">通常没有</td><td>代运营方自行报告</td><td>广告后台</td><td class="hl">GSC · GA4 月度报告</td></tr>
+        <tr><td>咨询对接</td><td>咨询表单</td><td>不适用</td><td>依赖落地页</td><td class="hl">即时通讯对接 + AI 收件箱</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="cap">其他方式以一般交易惯例为对比基准，因公司和合同而异 · FlowSite 2.0 数值以各套餐合同条件为准，不含增值税 · Synolink Inbox 按使用量计费</p>
+  </div>
+</section>
+
+<section id="price" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">06 · Pricing &amp; Guarantee</div>
+    <h2>套餐越高，<b>点击越多，单次点击成本越低。</b></h2>
+    <p class="sub">一年订阅，12 个月金额不变，无患者引流佣金。</p>
+    <div class="grid g3 price">
+      <div class="card"><div class="label">Economy-KR</div><div class="won">83<small>万韩元 / 月</small></div><hr><dl><dt>年度订阅费</dt><dd>996万韩元</dd><dt>年度点击目标</dt><dd>5,000 次</dd><dt>月均</dt><dd>约 417 次</dd><dt>单次点击折算</dt><dd>1,992 韩元</dd></dl></div>
+      <div class="card"><div class="label">Standard-KR</div><div class="won">125<small>万韩元 / 月</small></div><hr><dl><dt>年度订阅费</dt><dd>1,500万韩元</dd><dt>年度点击目标</dt><dd>8,823 次</dd><dt>月均</dt><dd>约 735 次</dd><dt>单次点击折算</dt><dd>约 1,700 韩元</dd></dl></div>
+      <div class="card inv"><div class="label">Premium-KR</div><div class="won">160<small>万韩元 / 月</small></div><hr><dl><dt>年度订阅费</dt><dd>1,920万韩元</dd><dt>年度点击目标</dt><dd>13,334 次</dd><dt>月均</dt><dd>约 1,111 次</dd><dt>单次点击折算</dt><dd>约 1,440 韩元</dd></dl></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>三个套餐均包含</h3>
+      <ul class="incl">
+        <li>韩文 FlowSite 搭建（科室、项目页面，移动端优化）</li>
+        <li>SEO 优化（Google · Naver）</li>
+        <li>GEO（生成式 AI）优化</li>
+        <li>GSC · GA4 对接及月度流量报告</li>
+        <li>官网修改及后续更新</li>
+        <li>医院即时通讯对接支持</li>
+        <li>CloudHospital 平台登记支持</li>
+        <li>Synolink Inbox 功能支持（按使用量计费）</li>
+      </ul>
+    </div>
+    <div class="grid g2">
+      <div class="card"><div class="label">衡量标准</div><h3 style="margin-top:6px">Google Search Console 搜索点击数</h3><p>自 GSC·GA4 对接日起累计 12 个月，并用 GA4 自然搜索流量交叉验证。不含付费广告、直接访问、内部访问和机器人流量。</p></div>
+      <div class="card inv"><div class="label">未达标时</div><h3 style="margin-top:6px">免订阅费运营直至达标</h3><p>例：Standard-KR 医院 12 个月达到 8,000 次时，在达到 8,823 次之前继续免费提供 SEO、GEO 运营和更新。</p></div>
+    </div>
+    <p class="cap">不含增值税 · 单次点击折算 = 年度订阅费 ÷ 年度点击目标 · 月均为年度目标 ÷ 12 的参考值 · 免费运营期间 Synolink Inbox 仍按使用量另行计费 · 具体条件以合同为准</p>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="wrap">
+    <div class="eyebrow">07 · Break-even</div>
+    <h2>点击不等于患者。<b>请用贵院自己的数字来算。</b></h2>
+    <p class="sub">我们写进合同的是搜索点击。点击转化为到院的比例和客单价因医院而异，请把下列数值换成贵院实际数字，确认盈亏平衡点。</p>
+    <div class="calc">
+      <div class="card">
+        <div class="label">套餐</div>
+        <div class="seg" role="group" aria-label="选择套餐">
+          <button type="button" data-p="0" aria-pressed="true">Economy</button>
+          <button type="button" data-p="1" aria-pressed="false">Standard</button>
+          <button type="button" data-p="2" aria-pressed="false">Premium</button>
+        </div>
+        <div class="fld"><label for="cv">点击 → 咨询转化率 <output id="cvo">1.0%</output></label><input id="cv" type="range" min="0.3" max="5" step="0.1" value="1"></div>
+        <div class="fld"><label for="vr">咨询 → 到院率 <output id="vro">30%</output></label><input id="vr" type="range" min="5" max="80" step="5" value="30"></div>
+        <div class="fld" style="margin-bottom:0"><label for="tk">人均患者收入 <output id="tko">100万韩元</output></label><input id="tk" type="range" min="5" max="500" step="5" value="100"></div>
+      </div>
+      <div class="card inv">
+        <div class="label">达到年度点击目标时（基于假设的估算）</div>
+        <div class="res" style="margin-top:18px">
+          <div><p>年度咨询</p><div class="stat" id="r1">50 次</div></div>
+          <div><p>年度到院</p><div class="stat" id="r2">15 人</div></div>
+          <div><p>估算收入</p><div class="stat" id="r3">1,500万</div></div>
+          <div><p>相对订阅费</p><div class="stat" id="r4">1.5 倍</div></div>
+        </div>
+        <p style="margin-top:22px;color:#fff;font-weight:700">盈亏平衡客单价 <span id="r5" style="color:var(--mint)">67万韩元</span>。人均患者收入超过该金额即可收回订阅费。</p>
+        <p class="cap" style="color:#C8D5F6">转化率、到院率、客单价均为您输入的假设值，并非 CloudHospital 保证的数值。未计入复诊、转介绍患者收入及医疗利润率。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">08 · Process</div>
+    <h2>从签约到上线约 4 周，<b>之后 12 个月用数字汇报。</b></h2>
+    <p class="sub">所需材料只有两项：营业执照副本和用于电子签约的邮箱。</p>
+    <div class="grid g4 steps">
+      <div class="card"><div class="n">STEP 01</div><h3>确定科室等级</h3><p>设定年度点击目标，并在合同中写明标准。</p></div>
+      <div class="card"><div class="n">STEP 02</div><h3>搭建 · 对接</h3><p>搭建 FlowSite，对接 GSC·GA4。对接日即计量起始日。</p></div>
+      <div class="card"><div class="n">STEP 03</div><h3>SEO · GEO 运营</h3><p>内容运营、修改更新、月度累计达成率报告。</p></div>
+      <div class="card inv"><div class="n" style="color:var(--mint)">STEP 04</div><h3>12 个月评估</h3><p>对比 GSC 累计点击与目标。未达标则免费运营直至达标。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">09 · FAQ</div>
+    <h2>签约之前<b>一定要问的问题。</b></h2>
+    <div style="margin-top:36px">
+      <details><summary>什么是 FlowSite？</summary><p>FlowSite 是把医院官网、博客、SEO、GEO（生成式 AI 优化）和即时通讯咨询整合在一起、让患者流量流动起来的医院专用站点。由 CloudHospital 提供，并在合同中写明年度搜索点击目标。</p></details>
+      <details><summary>点击数能保证患者数吗？</summary><p>不能。合同写明的指标是 Google Search Console 搜索点击数。点击转化为咨询和到院的比例，取决于科室、客单价和咨询响应速度。请在盈亏测算器中用贵院数字确认。</p></details>
+      <details><summary>未达标会退款吗？</summary><p>不是退款，而是延长运营。12 个月累计点击未达标时，免订阅费继续提供 SEO、GEO 运营和更新，直至达标。此期间 Synolink Inbox 仍按使用量计费。</p></details>
+      <details><summary>包含 Naver Place、地图、预约 App 的管理吗？</summary><p>不包含。FlowSite 以医院官网为基准进行优化，外部 App、地图平台的登记和代运营不在范围内。但会把门诊时间、位置、价格信息整理得与 App、地图一致。</p></details>
+      <details><summary>已经有官网了，还需要重新做吗？</summary><p>视医院情况而定。免费诊断会先确认现有官网的搜索收录状态和 AI 识别情况，再在咨询中确定并行还是迁移。</p></details>
+      <details><summary>可以做面向海外患者的多语言官网吗？</summary><p>FlowSite 仅限韩文。海外多语言官网和海外患者引流通过 CloudHospital 的 PB Plan 或 Scale-up Plan 进行，不能单独追加多语言。</p></details>
+      <details><summary>医疗广告审议和发布责任由谁承担？</summary><p>是否属于事前审议对象以及最终发布责任在医疗机构。CloudHospital 在运营中提供依据韩国《医疗法》第 56 条等标准的用语审核支持。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--mint)">10 · Next Step</div>
+    <h2>签约前先看数字。<b>免费诊断贵院的搜索与 AI 曝光。</b></h2>
+    <p class="sub">只需发来医院名称和科室，我们会确认目前的搜索曝光和 AI 识别状态并回复。看完诊断结果再判断也不迟。</p>
+    <div class="contact">
+      <a href="tel:+821067355659"><span class="label">电话</span><strong>+82 10-6735-5659</strong></a>
+      <a href="mailto:003@icloudhospital.com?subject=%5BFlowSite%5D%20%EB%AC%B4%EB%A3%8C%20%EC%A7%84%EB%8B%A8%20%EC%8B%A0%EC%B2%AD&body=%EB%B3%91%EC%9B%90%EB%AA%85%3A%0A%EC%A7%84%EB%A3%8C%EA%B3%BC%3A%0A%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A3%BC%EC%86%8C%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A"><span class="label">邮件申请诊断</span><strong>003@icloudhospital.com</strong></a>
+      <div><span class="label">负责人</span><strong>尹济宇 CSO</strong><span style="color:#C8D5F6;font-size:14px">CloudHospital 首席战略官</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>FlowSite 2.0 by CloudHospital · CloudHospital 株式会社 · 韩国首尔市江南区德黑兰路79街6号5层 · icloudhospital.com</p>
+    <p>本页介绍的是面向韩国市场的产品：为韩国境内医院搭建韩文站点，价格以 2026 KR Package 提案为准，以韩元计、不含增值税，点击按 Google 搜索计量。其他国家的价格与条件另行报价。具体条件以合同为准。引用统计的来源和调查对象已在各项中注明。</p>
+    <p>© 2026 CloudHospital. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="mcta"><a class="btn line" href="tel:+821067355659">电话咨询</a><a class="btn mint" href="#contact">申请免费诊断</a></div>
+
+<script>
+(function(){
+  var U={n:function(v){return Math.round(v).toLocaleString('zh-CN')},
+won:function(m){return m>=10000?(Math.round(m/1000)/10)+'\u4ebf\u97e9\u5143':Math.round(m).toLocaleString('zh-CN')+'\u4e07\u97e9\u5143'},x:function(v){return v.toFixed(1)+' \u500d'}};
+  var P=[{c:5000,f:996},{c:8823,f:1500},{c:13334,f:1920}],p=0;
+  var $=function(i){return document.getElementById(i)};
+  function run(){
+    var cv=+$('cv').value,vr=+$('vr').value,tk=+$('tk').value;
+    $('cvo').textContent=cv.toFixed(1)+'%';$('vro').textContent=vr+'%';$('tko').textContent=U.won(tk);
+    var inq=P[p].c*cv/100,vis=inq*vr/100,rev=vis*tk;
+    $('r1').textContent=U.n(inq);$('r2').textContent=U.n(vis);$('r3').textContent=U.won(rev);
+    $('r4').textContent=U.x(rev/P[p].f);$('r5').textContent=vis>0?U.won(Math.ceil(P[p].f/vis)):'-';
+  }
+  ['cv','vr','tk'].forEach(function(i){$(i).addEventListener('input',run)});
+  document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){
+    p=+b.dataset.p;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});run();});});
+  run();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,882 @@
+{
+ "<a href=\"#declare\">선언</a>": {
+  "en": "<a href=\"#declare\">Manifesto</a>",
+  "zh": "<a href=\"#declare\">宣言</a>"
+ },
+ "<a href=\"#only\">경쟁우위</a>": {
+  "en": "<a href=\"#only\">Advantage</a>",
+  "zh": "<a href=\"#only\">竞争优势</a>"
+ },
+ "<a href=\"#compare\">비교</a>": {
+  "en": "<a href=\"#compare\">Compare</a>",
+  "zh": "<a href=\"#compare\">对比</a>"
+ },
+ "<a href=\"#price\">가격·클릭 목표</a>": {
+  "en": "<a href=\"#price\">Pricing</a>",
+  "zh": "<a href=\"#price\">价格与点击目标</a>"
+ },
+ "<a href=\"#calc\">손익 계산</a>": {
+  "en": "<a href=\"#calc\">Break-even</a>",
+  "zh": "<a href=\"#calc\">盈亏测算</a>"
+ },
+ "<a href=\"/insights/\">인사이트</a>": {
+  "en": "<a href=\"/insights/\">Insights (KO)</a>",
+  "zh": "<a href=\"/insights/\">洞察（韩文）</a>"
+ },
+ "무료 진단 신청": {
+  "en": "Free diagnosis",
+  "zh": "申请免费诊断"
+ },
+ "<span class=\"c\">웹사이트 시대는 끝났습니다.</span><span class=\"m\">이제는 플로우사이트입니다.</span>": {
+  "en": "<span class=\"c\">The website era is over.</span><span class=\"m\">This is FlowSite.</span>",
+  "zh": "<span class=\"c\">网站时代已经结束。</span><span class=\"m\">现在是 FlowSite。</span>"
+ },
+ "웹사이트는 만들면 끝납니다. 플로우사이트는 <strong>연간 검색 클릭 목표를 계약서에 적고</strong>, 미달하면 달성할 때까지 <strong>구독료 없이 운영</strong>합니다. 해외 검색 유입으로 검증한 기술을 국내 병원 전용으로 다시 만들었습니다.": {
+  "en": "A website is finished the day it is delivered. FlowSite <strong>writes an annual search-click target into the contract</strong> and, if the target is missed, <strong>keeps operating at no subscription fee</strong> until it is reached. The technology was proven on overseas search traffic and rebuilt for clinics in Korea.",
+  "zh": "网站在交付那天就结束了。FlowSite <strong>把年度搜索点击目标写进合同</strong>，未达标则<strong>免订阅费继续运营</strong>直至达标。这套技术先在海外搜索流量中得到验证，再为韩国本土医院重新打造。"
+ },
+ "13,334<small>회</small>": {
+  "en": "13,334",
+  "zh": "13,334<small>次</small>"
+ },
+ "연간 검색 클릭 목표 (Premium-KR 기준, 계약서 명시)": {
+  "en": "Annual search-click target (Premium-KR, written into the contract)",
+  "zh": "年度搜索点击目标（Premium-KR，写入合同）"
+ },
+ "1,440<small>원</small>": {
+  "en": "<small>KRW </small>1,440",
+  "zh": "1,440<small>韩元</small>"
+ },
+ "클릭당 환산액 (연 구독료 ÷ 연 클릭 목표, Premium-KR)": {
+  "en": "Cost per target click (annual fee ÷ annual click target, Premium-KR)",
+  "zh": "单次点击折算成本（年费 ÷ 年度点击目标，Premium-KR）"
+ },
+ "0<small>원</small>": {
+  "en": "<small>KRW </small>0",
+  "zh": "0<small>韩元</small>"
+ },
+ "목표 미달 시 달성 시점까지 추가 구독료": {
+  "en": "Extra subscription fee if the target is missed, until it is reached",
+  "zh": "未达标时，直至达标为止的额外订阅费"
+ },
+ "01 · 선언": {
+  "en": "01 · Manifesto",
+  "zh": "01 · 宣言"
+ },
+ "우리는 웹사이트가 아닙니다. <b>플로우사이트입니다.</b>": {
+  "en": "We are not a website. <b>We are a FlowSite.</b>",
+  "zh": "我们不是网站。<b>我们是 FlowSite。</b>"
+ },
+ "웹사이트는 납품하는 날 일이 끝납니다. 플로우사이트는 환자 유입이 흐르기 시작할 때부터가 일의 시작입니다.": {
+  "en": "A website job ends on delivery day. A FlowSite job begins when patient traffic starts to flow.",
+  "zh": "网站的工作在交付当天结束；FlowSite 的工作从患者流量开始流动时才开始。"
+ },
+ "웹사이트": {
+  "en": "Website",
+  "zh": "网站"
+ },
+ "보여주는 곳": {
+  "en": "A place to show",
+  "zh": "用来展示的地方"
+ },
+ "납품하는 날 일이 끝납니다. 환자가 들어오는지는 계약서 어디에도 없습니다.": {
+  "en": "The work ends on delivery day. Whether patients arrive appears nowhere in the contract.",
+  "zh": "交付当天工作即告结束。患者是否到来，合同里只字未提。"
+ },
+ "블로그": {
+  "en": "Blog",
+  "zh": "博客"
+ },
+ "계속 써야 유지되는 곳": {
+  "en": "Alive only while you keep writing",
+  "zh": "必须持续更新才能维持"
+ },
+ "포스팅 건수를 삽니다. 유입이 몇 건인지는 계약서에 없습니다.": {
+  "en": "You buy a number of posts. How much traffic they bring is not in the contract.",
+  "zh": "买的是发文篇数，带来多少流量并不在合同里。"
+ },
+ "유입이 흐르는 곳": {
+  "en": "Where traffic flows",
+  "zh": "流量流动的地方"
+ },
+ "홈페이지, 블로그, SEO, GEO, AI 상담이 하나로 움직이고, 연간 검색 클릭 목표를 계약서에 적습니다.": {
+  "en": "Homepage, blog, SEO, GEO and AI consultation move as one, and the annual search-click target is written into the contract.",
+  "zh": "官网、博客、SEO、GEO、AI 咨询一体运转，并把年度搜索点击目标写进合同。"
+ },
+ "STEP 1 · 해외에서 먼저 검증": {
+  "en": "STEP 1 · Proven overseas first",
+  "zh": "STEP 1 · 先在海外验证"
+ },
+ "80만": {
+  "en": "800K",
+  "zh": "80万"
+ },
+ "클라우드호스피탈 해외 플랫폼 방문자": {
+  "en": "Visitors to the CloudHospital global platform",
+  "zh": "CloudHospital 海外平台访客"
+ },
+ "광고가 아니라 검색으로 만들었습니다. 유입의 약 78%가 오가닉 검색, 유료 검색 0%.": {
+  "en": "Built with search, not ads. About 78% of traffic is organic search; paid search is 0%.",
+  "zh": "靠搜索而非广告实现。约 78% 流量来自自然搜索，付费搜索为 0%。"
+ },
+ "80만: 2025년, CloudHospital 자체 집계 · 78%: Similarweb, 2026.9, 데스크톱 기준": {
+  "en": "800K: 2025, CloudHospital internal count · 78%: Similarweb, Sep 2026, desktop",
+  "zh": "80万：2025 年，CloudHospital 自行统计 · 78%：Similarweb，2026 年 9 月，桌面端"
+ },
+ "STEP 2 · 국내 전용으로 개발": {
+  "en": "STEP 2 · Rebuilt for Korea",
+  "zh": "STEP 2 · 为韩国本土开发"
+ },
+ "국내 병원 전용 유입 사이트": {
+  "en": "A traffic site built for clinics in Korea",
+  "zh": "韩国医院专用的引流站点"
+ },
+ "해외 환자를 검색으로 끌어온 기술을, 한국어 검색과 국내 AI 검색에 맞춰 다시 만들었습니다. 원장님은 진료에 집중하시고, 유입 운영은 12개월간 저희가 맡습니다.": {
+  "en": "The technology that brought overseas patients through search, rebuilt for Korean-language search and AI search in Korea. You focus on patients; we run the traffic operation for 12 months.",
+  "zh": "把通过搜索吸引海外患者的技术，针对韩语搜索和韩国本土 AI 搜索重新打造。院长专注诊疗，流量运营 12 个月由我们负责。"
+ },
+ "02 · 왜 지금인가": {
+  "en": "02 · Why now",
+  "zh": "02 · 为什么是现在"
+ },
+ "환자도, 원장님도 <b>이미 AI에게 먼저 묻고 있습니다.</b>": {
+  "en": "Patients, and doctors too, <b>already ask AI first.</b>",
+  "zh": "患者和医生，<b>都已经先问 AI。</b>"
+ },
+ "검색 결과에서 답을 보고 끝내는 비율이 1년 새 56%에서 69%로 올랐습니다. AI가 읽지 못하는 홈페이지는 비교 대상에도 오르지 못합니다.": {
+  "en": "Searches that end on the results page rose from 56% to 69% in one year. A homepage AI cannot read never makes the shortlist.",
+  "zh": "看完搜索结果页就结束的比例，一年内从 56% 升至 69%。AI 读不懂的官网，连比较对象都算不上。"
+ },
+ "<span class=\"pill\">AI 후보에 없으면 비교 대상이 아니다</span>": {
+  "en": "<span class=\"pill\">NOT ON THE AI SHORTLIST = NOT COMPARED</span>",
+  "zh": "<span class=\"pill\">不在 AI 候选中 = 不被比较</span>"
+ },
+ "클릭 없이 끝나는 구글 검색": {
+  "en": "Google searches ending without a click",
+  "zh": "零点击结束的谷歌搜索"
+ },
+ "2024년 56% → 2025년 69%. 검색 화면에서 답을 보고 떠납니다.": {
+  "en": "56% in 2024 → 69% in 2025. Users read the answer on the results page and leave.",
+  "zh": "2024 年 56% → 2025 年 69%。用户在结果页看到答案就离开。"
+ },
+ "의사 선택에 가장 큰 영향": {
+  "en": "Biggest influence on choosing a doctor",
+  "zh": "对选择医生影响最大的渠道"
+ },
+ "구글 검색 34%, 의사 추천 32%보다 높습니다. 미국 성인 992명, 2026.4.": {
+  "en": "Higher than Google search (34%) and doctor referral (32%). 992 US adults, Apr 2026.",
+  "zh": "高于谷歌搜索 34% 和医生推荐 32%。美国成年人 992 名，2026 年 4 月。"
+ },
+ "AI 추천 병원의 정보량": {
+  "en": "Information volume of AI-recommended clinics",
+  "zh": "AI 推荐医院的信息量"
+ },
+ "12<small>배</small>": {
+  "en": "12<small>×</small>",
+  "zh": "12<small>倍</small>"
+ },
+ "추천된 곳 평균 133건, 추천되지 않은 곳 11건.": {
+  "en": "133 items on average for recommended providers vs 11 for those not recommended.",
+  "zh": "被推荐者平均 133 条，未被推荐者 11 条。"
+ },
+ "병·의원 의사의 AI 이용률": {
+  "en": "AI use among clinic and hospital doctors in Korea",
+  "zh": "韩国医院、诊所医生的 AI 使用率"
+ },
+ "최근 한 달 이용률이 1년 만에 31%에서 63%로. 원장님이 쓰는 만큼 환자도 씁니다.": {
+  "en": "Use in the past month went from 31% to 63% in a year. Patients use it as much as doctors do.",
+  "zh": "近一个月使用率一年内从 31% 升至 63%。医生在用，患者同样在用。"
+ },
+ "<span>AI 경유 방문 전환율 <em>1.34%</em> vs 일반 방문 0.55%</span><span>ChatGPT 건강 상담 <em>10건 중 7건</em>은 진료 시간 밖</span>": {
+  "en": "<span>Conversion of AI-referred visits <em>1.34%</em> vs 0.55% for other visits</span><span><em>7 in 10</em> ChatGPT health conversations happen outside clinic hours</span>",
+  "zh": "<span>AI 引荐访问转化率 <em>1.34%</em>，普通访问 0.55%</span><span>ChatGPT 健康咨询 <em>10 次中有 7 次</em>发生在门诊时间之外</span>"
+ },
+ "출처: CloudHospital 「Code Red, Golden Hour」(2026) 인용 데이터, 해외 이용자 대상 조사 기준이며 국내 수치와 다를 수 있음 · 의사 AI 이용률: 메디게이트 병원·의원 의사 1,380명 조사(2026.7 발표)": {
+  "en": "Source: data cited in CloudHospital \"Code Red, Golden Hour\" (2026), based on surveys of overseas users; figures in Korea may differ · Doctor AI use: Medigate survey of 1,380 clinic and hospital doctors (published Jul 2026)",
+  "zh": "来源：CloudHospital《Code Red, Golden Hour》(2026) 引用数据，基于海外用户调查，韩国本土数值可能不同 · 医生 AI 使用率：Medigate 对 1,380 名医院、诊所医生的调查（2026 年 7 月发布）"
+ },
+ "03 · 포지셔닝": {
+  "en": "03 · Positioning",
+  "zh": "03 · 定位"
+ },
+ "유입을 약속하고 끝까지 운영하는 자리, <b>그 칸이 비어 있었습니다.</b>": {
+  "en": "Promise the traffic and keep operating to the end. <b>That square was empty.</b>",
+  "zh": "承诺流量并运营到底，<b>这个位置一直是空的。</b>"
+ },
+ "원장님이 묻는 질문은 둘입니다. 환자가 실제로 들어오는가, 그리고 만든 뒤에도 누가 책임지는가.": {
+  "en": "Clinic owners ask two questions. Do patients actually arrive, and who is responsible after launch.",
+  "zh": "院长只问两个问题：患者真的会来吗？上线之后谁负责？"
+ },
+ "<span class=\"pill\">약속 + 운영 = FLOWSITE</span>": {
+  "en": "<span class=\"pill\">PROMISE + OPERATION = FLOWSITE</span>",
+  "zh": "<span class=\"pill\">承诺 + 运营 = FLOWSITE</span>"
+ },
+ "유입 목표를 계약서에 →": {
+  "en": "Traffic target in contract →",
+  "zh": "流量目标写入合同 →"
+ },
+ "<span class=\"empty\">비어 있는 자리</span>": {
+  "en": "<span class=\"empty\">Empty square</span>",
+  "zh": "<span class=\"empty\">空白位置</span>"
+ },
+ "FlowSite 2.0<small>유입 약속 + 12개월 운영</small>": {
+  "en": "FlowSite 2.0<small>Traffic promise + 12-month operation</small>",
+  "zh": "FlowSite 2.0<small>流量承诺 + 12 个月运营</small>"
+ },
+ "유입 약속 없음": {
+  "en": "No traffic promise",
+  "zh": "无流量承诺"
+ },
+ "일반 병원 홈페이지<small>납품 후 종료</small>": {
+  "en": "Typical clinic website<small>Ends at delivery</small>",
+  "zh": "普通医院官网<small>交付即结束</small>"
+ },
+ "블로그 대행<small>운영하지만 약속 없음</small>": {
+  "en": "Blog agency<small>Operates, no promise</small>",
+  "zh": "博客代运营<small>有运营，无承诺</small>"
+ },
+ "검색광고<small>끄는 순간 유입 0</small>": {
+  "en": "Search ads<small>Traffic stops when paused</small>",
+  "zh": "搜索广告<small>一停投流量归零</small>"
+ },
+ "<span>← 납품하면 끝</span><span>계속 운영 →</span>": {
+  "en": "<span>← Ends at delivery</span><span>Ongoing operation →</span>",
+  "zh": "<span>← 交付即结束</span><span>持续运营 →</span>"
+ },
+ "계약서에 적는 연간 검색 클릭": {
+  "en": "Annual search clicks written into the contract",
+  "zh": "写入合同的年度搜索点击"
+ },
+ "5,000~13,334<small>회</small>": {
+  "en": "5,000–13,334",
+  "zh": "5,000~13,334<small>次</small>"
+ },
+ "플랜별 5,000 · 8,823 · 13,334회": {
+  "en": "By plan: 5,000 · 8,823 · 13,334",
+  "zh": "按套餐：5,000 · 8,823 · 13,334 次"
+ },
+ "클릭당 환산 비용": {
+  "en": "Cost per target click",
+  "zh": "单次点击折算成本"
+ },
+ "1,440~1,992<small>원</small>": {
+  "en": "<small>KRW </small>1,440–1,992",
+  "zh": "1,440~1,992<small>韩元</small>"
+ },
+ "병원이 지금 쓰는 검색광고 클릭 단가와 바로 비교하십시오.": {
+  "en": "Compare it directly with what your clinic pays per search-ad click today.",
+  "zh": "请直接与贵院目前的搜索广告点击单价比较。"
+ },
+ "목표에 못 미치면": {
+  "en": "If the target is missed",
+  "zh": "如果未达标"
+ },
+ "구독료 0원": {
+  "en": "KRW 0 fee",
+  "zh": "订阅费 0 韩元"
+ },
+ "달성 시점까지 무료로 계속 운영합니다.": {
+  "en": "We keep operating at no charge until the target is reached.",
+  "zh": "免费持续运营，直至达标。"
+ },
+ "클릭은 Google Search Console 검색 클릭 기준(GA4 교차 검증), 연동일부터 12개월 누적 · 매트릭스는 일반적인 거래 관행 기준의 개념도입니다": {
+  "en": "Clicks are Google Search Console search clicks (cross-checked with GA4), cumulative over 12 months from the connection date · The matrix is a conceptual map based on common market practice",
+  "zh": "点击以 Google Search Console 搜索点击为准（GA4 交叉验证），自对接日起累计 12 个月 · 矩阵为基于一般交易惯例的概念图"
+ },
+ "04 · 경쟁우위": {
+  "en": "04 · Advantage",
+  "zh": "04 · 竞争优势"
+ },
+ "홈페이지 업체가 따라 할 수 없는 이유, <b>만드는 회사가 아니라 유입을 운영해 온 회사이기 때문입니다.</b>": {
+  "en": "Why a web agency cannot copy this: <b>we are a company that has operated traffic, not one that builds pages.</b>",
+  "zh": "建站公司无法照搬的原因：<b>我们是长期运营流量的公司，而不是做页面的公司。</b>"
+ },
+ "아래 6가지를 한 계약에 모두 거는 업체가 있다면 그곳과 계약하셔도 좋습니다. 견적서를 받으실 때 이 6가지를 그대로 물어보십시오.": {
+  "en": "If another vendor puts all six of these into one contract, sign with them. Ask these six questions when you receive a quote.",
+  "zh": "如果有哪家公司把下面 6 项全部写进同一份合同，您大可与其签约。拿到报价单时，请原样问这 6 个问题。"
+ },
+ "유입 숫자를 계약서에 적습니다": {
+  "en": "The traffic number goes into the contract",
+  "zh": "把流量数字写进合同"
+ },
+ "연간 검색 클릭 5,000 · 8,823 · 13,334회. 납품일이나 포스팅 건수가 아니라 병원에 실제로 들어온 클릭이 계약 지표입니다.": {
+  "en": "5,000 · 8,823 · 13,334 search clicks a year. The contract metric is clicks that actually reached your clinic, not a delivery date or a post count.",
+  "zh": "年度搜索点击 5,000 · 8,823 · 13,334 次。合同指标不是交付日期或发文篇数，而是真正进入医院的点击。"
+ },
+ "통상의 제작·대행 계약 <span>→ 유입 지표 조항 없음</span>": {
+  "en": "Typical build or agency contract <span>→ no traffic clause</span>",
+  "zh": "通常的建站、代运营合同 <span>→ 无流量指标条款</span>"
+ },
+ "미달의 비용을 저희가 집니다": {
+  "en": "We carry the cost of a shortfall",
+  "zh": "未达标的成本由我们承担"
+ },
+ "12개월 누적이 목표에 못 미치면, 도달할 때까지 구독료 없이 SEO·GEO 운영과 업데이트를 계속합니다.": {
+  "en": "If the 12-month total falls short, we continue SEO and GEO operation and updates with no subscription fee until the target is reached.",
+  "zh": "12 个月累计未达标时，免订阅费继续 SEO、GEO 运营和更新，直至达标。"
+ },
+ "통상의 제작·대행 계약 <span>→ 미달 시 병원 부담</span>": {
+  "en": "Typical build or agency contract <span>→ the clinic carries it</span>",
+  "zh": "通常的建站、代运营合同 <span>→ 由医院承担</span>"
+ },
+ "검색으로 유입을 만든 자체 실적이 있습니다": {
+  "en": "Our own record of building traffic through search",
+  "zh": "有靠搜索做出流量的自有实绩"
+ },
+ "클라우드호스피탈 플랫폼은 유입의 약 78%가 오가닉 검색, 유료 검색 0%입니다. 남의 사이트를 만들기 전에 자기 플랫폼으로 먼저 증명했습니다.": {
+  "en": "On the CloudHospital platform about 78% of traffic is organic search and paid search is 0%. We proved it on our own platform before building for others.",
+  "zh": "CloudHospital 平台约 78% 流量来自自然搜索，付费搜索为 0%。在为别人建站之前，先用自己的平台证明。"
+ },
+ "근거 <span style=\"color:var(--muted)\">→ Similarweb, 2026.9, 데스크톱 기준</span>": {
+  "en": "Evidence <span style=\"color:var(--muted)\">→ Similarweb, Sep 2026, desktop</span>",
+  "zh": "依据 <span style=\"color:var(--muted)\">→ Similarweb，2026 年 9 月，桌面端</span>"
+ },
+ "자체 의료 플랫폼에 병원을 등록합니다": {
+  "en": "We list your clinic on our own medical platform",
+  "zh": "把医院登记到自有医疗平台"
+ },
+ "의료 AI 인용의 52.6%는 병원 홈페이지가 아니라 디렉터리·리스팅에서 나옵니다. 플로우사이트는 홈페이지와 플랫폼 등록을 함께 진행합니다.": {
+  "en": "52.6% of medical AI citations come from directories and listings, not clinic homepages. FlowSite runs the homepage and the platform listing together.",
+  "zh": "医疗类 AI 引用有 52.6% 来自目录和列表平台，而非医院官网。FlowSite 同时推进官网与平台登记。"
+ },
+ "웹에이전시 <span>→ 자체 의료 플랫폼 없음</span>": {
+  "en": "Web agency <span>→ no medical platform of its own</span>",
+  "zh": "建站公司 <span>→ 没有自有医疗平台</span>"
+ },
+ "유입 다음 단계까지 연결합니다": {
+  "en": "We connect the step after the click",
+  "zh": "连接流量之后的下一步"
+ },
+ "홈페이지 문의를 병원 메신저로 바로 연결하고, Synolink Inbox로 진료 시간 밖 문의까지 한 화면에서 관리합니다.": {
+  "en": "Homepage inquiries go straight to the messenger your clinic uses, and Synolink Inbox manages after-hours inquiries on one screen.",
+  "zh": "官网咨询直接接入医院在用的即时通讯工具，并通过 Synolink Inbox 在同一界面管理门诊时间外的咨询。"
+ },
+ "통상의 홈페이지 <span>→ 문의 폼 · 전화번호</span>": {
+  "en": "Typical homepage <span>→ inquiry form and phone number</span>",
+  "zh": "通常的官网 <span>→ 咨询表单、电话号码</span>"
+ },
+ "GEO와 의료광고 검토가 기본입니다": {
+  "en": "GEO and medical-ad review are standard",
+  "zh": "GEO 与医疗广告审核是标配"
+ },
+ "의료진·진료·비용 정보를 AI가 읽는 구조로 만들고, 의료법 제56조 기준의 표현 검토를 운영에 포함합니다. 추가 견적이 아닙니다.": {
+  "en": "Doctor, treatment and price information is structured for AI to read, and wording review under Article 56 of the Korean Medical Service Act is part of operation. Not an add-on quote.",
+  "zh": "把医生、诊疗、费用信息做成 AI 可读的结构，并将依据韩国《医疗法》第 56 条的用语审核纳入运营。不另行报价。"
+ },
+ "통상의 제작·대행 계약 <span>→ 별도 작업 · 별도 비용</span>": {
+  "en": "Typical build or agency contract <span>→ separate work, separate cost</span>",
+  "zh": "通常的建站、代运营合同 <span>→ 另行作业、另行收费</span>"
+ },
+ "타 방식은 일반적인 거래 관행 기준이며 업체와 계약에 따라 다를 수 있습니다 · 52.6%: CloudHospital 「Code Red, Golden Hour」(2026) 인용 데이터, 해외 조사 기준 · Synolink Inbox는 사용량에 따라 별도 과금": {
+  "en": "Other methods reflect common market practice and vary by vendor and contract · 52.6%: data cited in CloudHospital \"Code Red, Golden Hour\" (2026), overseas survey · Synolink Inbox is billed separately by usage",
+  "zh": "其他方式以一般交易惯例为准，因公司和合同而异 · 52.6%：CloudHospital《Code Red, Golden Hour》(2026) 引用数据，海外调查 · Synolink Inbox 按使用量另行计费"
+ },
+ "05 · 기존 방식과의 비교": {
+  "en": "05 · Versus existing options",
+  "zh": "05 · 与现有方式对比"
+ },
+ "남들은 납품으로 끝내고, <b>우리는 유입으로 증명합니다.</b>": {
+  "en": "Others finish at delivery. <b>We prove it with traffic.</b>",
+  "zh": "别人以交付结束，<b>我们用流量证明。</b>"
+ },
+ "병원이 지금 돈을 쓰는 세 가지 방식과 같은 항목으로 비교했습니다.": {
+  "en": "Compared on the same items with the three ways clinics spend money today.",
+  "zh": "与医院目前花钱的三种方式按相同项目对比。"
+ },
+ "비교 항목": {
+  "en": "Item",
+  "zh": "对比项目"
+ },
+ "일반 병원 홈페이지": {
+  "en": "Typical clinic website",
+  "zh": "普通医院官网"
+ },
+ "블로그 마케팅 대행": {
+  "en": "Blog marketing agency",
+  "zh": "博客营销代运营"
+ },
+ "검색광고": {
+  "en": "Search ads",
+  "zh": "搜索广告"
+ },
+ "병원이 사는 것": {
+  "en": "What the clinic buys",
+  "zh": "医院买到的是什么"
+ },
+ "디자인과 페이지": {
+  "en": "Design and pages",
+  "zh": "设计与页面"
+ },
+ "포스팅 건수": {
+  "en": "Number of posts",
+  "zh": "发文篇数"
+ },
+ "광고 클릭": {
+  "en": "Ad clicks",
+  "zh": "广告点击"
+ },
+ "12개월 검색 클릭": {
+  "en": "12 months of search clicks",
+  "zh": "12 个月搜索点击"
+ },
+ "비용 구조": {
+  "en": "Cost structure",
+  "zh": "费用结构"
+ },
+ "제작비 일시금 + 유지보수": {
+  "en": "One-off build fee + maintenance",
+  "zh": "一次性建站费 + 维护费"
+ },
+ "월 대행료": {
+  "en": "Monthly agency fee",
+  "zh": "月度代运营费"
+ },
+ "클릭마다 과금": {
+  "en": "Charged per click",
+  "zh": "按点击计费"
+ },
+ "월 83만~160만 원 고정": {
+  "en": "Fixed KRW 830K–1.6M a month",
+  "zh": "每月固定 83万~160万韩元"
+ },
+ "유입 목표 계약서 명시": {
+  "en": "Traffic target in contract",
+  "zh": "流量目标写入合同"
+ },
+ "통상 없음": {
+  "en": "Usually none",
+  "zh": "通常没有"
+ },
+ "해당 없음": {
+  "en": "Not applicable",
+  "zh": "不适用"
+ },
+ "연 5,000~13,334회 명시": {
+  "en": "5,000–13,334 a year, stated",
+  "zh": "明确写入：年 5,000~13,334 次"
+ },
+ "목표 미달 시": {
+  "en": "If the target is missed",
+  "zh": "未达标时"
+ },
+ "병원 부담": {
+  "en": "Clinic carries it",
+  "zh": "由医院承担"
+ },
+ "달성 시점까지 무료 운영": {
+  "en": "Free operation until reached",
+  "zh": "免费运营直至达标"
+ },
+ "AI 검색(GEO) 대응": {
+  "en": "AI search (GEO)",
+  "zh": "AI 搜索（GEO）应对"
+ },
+ "별도 작업": {
+  "en": "Separate work",
+  "zh": "另行作业"
+ },
+ "기본 포함": {
+  "en": "Included",
+  "zh": "标配"
+ },
+ "수정 · 업데이트": {
+  "en": "Edits and updates",
+  "zh": "修改与更新"
+ },
+ "건별 비용": {
+  "en": "Charged per request",
+  "zh": "按次收费"
+ },
+ "구독에 포함": {
+  "en": "Included in subscription",
+  "zh": "包含在订阅内"
+ },
+ "성과 확인": {
+  "en": "Performance reporting",
+  "zh": "成效确认"
+ },
+ "대행사 자체 보고": {
+  "en": "Agency's own report",
+  "zh": "代运营方自行报告"
+ },
+ "광고 관리 화면": {
+  "en": "Ad manager screen",
+  "zh": "广告后台"
+ },
+ "GSC · GA4 월간 리포트": {
+  "en": "Monthly GSC · GA4 report",
+  "zh": "GSC · GA4 月度报告"
+ },
+ "문의 연결": {
+  "en": "Inquiry handling",
+  "zh": "咨询对接"
+ },
+ "문의 폼": {
+  "en": "Inquiry form",
+  "zh": "咨询表单"
+ },
+ "랜딩 페이지 의존": {
+  "en": "Depends on landing page",
+  "zh": "依赖落地页"
+ },
+ "메신저 연동 + AI 인박스": {
+  "en": "Messenger link + AI inbox",
+  "zh": "即时通讯对接 + AI 收件箱"
+ },
+ "타 방식은 일반적인 거래 관행을 기준으로 한 비교이며 업체와 계약에 따라 다를 수 있습니다 · FlowSite 2.0 수치는 플랜별 계약 조건 기준, VAT 별도 · Synolink Inbox는 사용량 과금": {
+  "en": "Other methods are compared on common market practice and vary by vendor and contract · FlowSite 2.0 figures follow each plan's contract terms, VAT excluded · Synolink Inbox is billed by usage",
+  "zh": "其他方式以一般交易惯例为对比基准，因公司和合同而异 · FlowSite 2.0 数值以各套餐合同条件为准，不含增值税 · Synolink Inbox 按使用量计费"
+ },
+ "플랜이 올라갈수록 <b>클릭은 늘고 클릭당 비용은 내려갑니다.</b>": {
+  "en": "The higher the plan, <b>the more clicks and the lower the cost per click.</b>",
+  "zh": "套餐越高，<b>点击越多，单次点击成本越低。</b>"
+ },
+ "1년 구독, 12개월 동일 금액, 환자 유치 수수료 없음.": {
+  "en": "One-year subscription, same amount for 12 months, no patient-acquisition commission.",
+  "zh": "一年订阅，12 个月金额不变，无患者引流佣金。"
+ },
+ "83<small>만 원 / 월</small>": {
+  "en": "<small>KRW </small>830K<small> / mo</small>",
+  "zh": "83<small>万韩元 / 月</small>"
+ },
+ "연간 구독료": {
+  "en": "Annual fee",
+  "zh": "年度订阅费"
+ },
+ "996만 원": {
+  "en": "KRW 9.96M",
+  "zh": "996万韩元"
+ },
+ "연간 클릭 목표": {
+  "en": "Annual click target",
+  "zh": "年度点击目标"
+ },
+ "5,000회": {
+  "en": "5,000",
+  "zh": "5,000 次"
+ },
+ "월 평균": {
+  "en": "Monthly average",
+  "zh": "月均"
+ },
+ "약 417회": {
+  "en": "approx. 417",
+  "zh": "约 417 次"
+ },
+ "클릭당 환산액": {
+  "en": "Cost per target click",
+  "zh": "单次点击折算"
+ },
+ "1,992원": {
+  "en": "KRW 1,992",
+  "zh": "1,992 韩元"
+ },
+ "125<small>만 원 / 월</small>": {
+  "en": "<small>KRW </small>1.25M<small> / mo</small>",
+  "zh": "125<small>万韩元 / 月</small>"
+ },
+ "1,500만 원": {
+  "en": "KRW 15.0M",
+  "zh": "1,500万韩元"
+ },
+ "8,823회": {
+  "en": "8,823",
+  "zh": "8,823 次"
+ },
+ "약 735회": {
+  "en": "approx. 735",
+  "zh": "约 735 次"
+ },
+ "약 1,700원": {
+  "en": "approx. KRW 1,700",
+  "zh": "约 1,700 韩元"
+ },
+ "160<small>만 원 / 월</small>": {
+  "en": "<small>KRW </small>1.6M<small> / mo</small>",
+  "zh": "160<small>万韩元 / 月</small>"
+ },
+ "1,920만 원": {
+  "en": "KRW 19.2M",
+  "zh": "1,920万韩元"
+ },
+ "13,334회": {
+  "en": "13,334",
+  "zh": "13,334 次"
+ },
+ "약 1,111회": {
+  "en": "approx. 1,111",
+  "zh": "约 1,111 次"
+ },
+ "약 1,440원": {
+  "en": "approx. KRW 1,440",
+  "zh": "约 1,440 韩元"
+ },
+ "3개 플랜 공통 포함": {
+  "en": "Included in all three plans",
+  "zh": "三个套餐均包含"
+ },
+ "한국어 플로우사이트 구축 (진료과·시술 페이지, 모바일 최적화)": {
+  "en": "Korean-language FlowSite build (specialty and treatment pages, mobile optimized)",
+  "zh": "韩文 FlowSite 搭建（科室、项目页面，移动端优化）"
+ },
+ "SEO 최적화 (Google · Naver)": {
+  "en": "SEO (Google · Naver)",
+  "zh": "SEO 优化（Google · Naver）"
+ },
+ "GEO(생성형 AI) 최적화": {
+  "en": "GEO (generative AI) optimization",
+  "zh": "GEO（生成式 AI）优化"
+ },
+ "GSC · GA4 연동 및 월간 트래픽 리포트": {
+  "en": "GSC · GA4 connection and monthly traffic report",
+  "zh": "GSC · GA4 对接及月度流量报告"
+ },
+ "홈페이지 수정 및 향후 업데이트": {
+  "en": "Homepage edits and future updates",
+  "zh": "官网修改及后续更新"
+ },
+ "병원 메신저 연동 지원": {
+  "en": "Clinic messenger integration",
+  "zh": "医院即时通讯对接支持"
+ },
+ "클라우드호스피탈 플랫폼 등록 지원": {
+  "en": "Listing support on the CloudHospital platform",
+  "zh": "CloudHospital 平台登记支持"
+ },
+ "Synolink Inbox 기능 지원 (사용량 과금)": {
+  "en": "Synolink Inbox support (billed by usage)",
+  "zh": "Synolink Inbox 功能支持（按使用量计费）"
+ },
+ "측정 기준": {
+  "en": "How it is measured",
+  "zh": "衡量标准"
+ },
+ "Google Search Console 검색 클릭 수": {
+  "en": "Google Search Console search clicks",
+  "zh": "Google Search Console 搜索点击数"
+ },
+ "GSC·GA4 연동일부터 12개월 누적. GA4 자연 검색 유입으로 교차 검증합니다. 유료 광고·직접 유입·내부 접속·봇 트래픽은 제외합니다.": {
+  "en": "Cumulative for 12 months from the GSC·GA4 connection date, cross-checked against GA4 organic search traffic. Paid ads, direct visits, internal access and bot traffic are excluded.",
+  "zh": "自 GSC·GA4 对接日起累计 12 个月，并用 GA4 自然搜索流量交叉验证。不含付费广告、直接访问、内部访问和机器人流量。"
+ },
+ "달성 시점까지 구독료 없이 운영": {
+  "en": "Operation with no subscription fee until reached",
+  "zh": "免订阅费运营直至达标"
+ },
+ "예: Standard-KR 병원이 12개월간 8,000회 달성 시, 8,823회 도달까지 SEO·GEO 운영과 업데이트를 무료로 계속 제공합니다.": {
+  "en": "Example: a Standard-KR clinic that reaches 8,000 clicks in 12 months keeps receiving SEO and GEO operation and updates at no charge until it reaches 8,823.",
+  "zh": "例：Standard-KR 医院 12 个月达到 8,000 次时，在达到 8,823 次之前继续免费提供 SEO、GEO 运营和更新。"
+ },
+ "VAT 별도 · 클릭당 환산액 = 연간 구독료 ÷ 연간 클릭 목표 · 월 평균은 연간 목표 ÷ 12 참고치 · Synolink Inbox 사용료는 무료 운영 기간에도 사용량에 따라 별도 과금 · 세부 조건은 계약서 기준": {
+  "en": "VAT excluded · Cost per target click = annual fee ÷ annual click target · Monthly average = annual target ÷ 12, for reference · Synolink Inbox is billed by usage during the free-operation period as well · Detailed terms follow the contract",
+  "zh": "不含增值税 · 单次点击折算 = 年度订阅费 ÷ 年度点击目标 · 月均为年度目标 ÷ 12 的参考值 · 免费运营期间 Synolink Inbox 仍按使用量另行计费 · 具体条件以合同为准"
+ },
+ "클릭은 환자가 아닙니다. <b>원장님 병원 숫자로 직접 계산하십시오.</b>": {
+  "en": "A click is not a patient. <b>Run the numbers with your own clinic data.</b>",
+  "zh": "点击不等于患者。<b>请用贵院自己的数字来算。</b>"
+ },
+ "저희가 계약서에 거는 것은 검색 클릭입니다. 클릭이 내원으로 바뀌는 비율과 객단가는 병원마다 다르므로, 아래 값을 병원 실제 수치로 바꿔 손익분기를 확인하십시오.": {
+  "en": "What we put in the contract is search clicks. Conversion to visits and revenue per patient differ by clinic, so replace the values below with your real figures and check the break-even.",
+  "zh": "我们写进合同的是搜索点击。点击转化为到院的比例和客单价因医院而异，请把下列数值换成贵院实际数字，确认盈亏平衡点。"
+ },
+ "플랜": {
+  "en": "Plan",
+  "zh": "套餐"
+ },
+ "클릭 → 문의 전환율 <output id=\"cvo\">1.0%</output>": {
+  "en": "Click → inquiry rate <output id=\"cvo\">1.0%</output>",
+  "zh": "点击 → 咨询转化率 <output id=\"cvo\">1.0%</output>"
+ },
+ "문의 → 내원율 <output id=\"vro\">30%</output>": {
+  "en": "Inquiry → visit rate <output id=\"vro\">30%</output>",
+  "zh": "咨询 → 到院率 <output id=\"vro\">30%</output>"
+ },
+ "환자 1인당 평균 매출 <output id=\"tko\">100만 원</output>": {
+  "en": "Average revenue per patient <output id=\"tko\">KRW 1.00M</output>",
+  "zh": "人均患者收入 <output id=\"tko\">100万韩元</output>"
+ },
+ "연간 클릭 목표 달성 시 (가정 기반 추정)": {
+  "en": "If the annual click target is reached (estimate from your assumptions)",
+  "zh": "达到年度点击目标时（基于假设的估算）"
+ },
+ "연간 문의": {
+  "en": "Inquiries / year",
+  "zh": "年度咨询"
+ },
+ "50건": {
+  "en": "50",
+  "zh": "50 次"
+ },
+ "연간 내원": {
+  "en": "Visits / year",
+  "zh": "年度到院"
+ },
+ "15명": {
+  "en": "15",
+  "zh": "15 人"
+ },
+ "추정 매출": {
+  "en": "Estimated revenue",
+  "zh": "估算收入"
+ },
+ "1,500만": {
+  "en": "KRW 15.0M",
+  "zh": "1,500万"
+ },
+ "구독료 대비": {
+  "en": "vs subscription fee",
+  "zh": "相对订阅费"
+ },
+ "1.5배": {
+  "en": "1.5×",
+  "zh": "1.5 倍"
+ },
+ "손익분기 객단가 <span id=\"r5\" style=\"color:var(--mint)\">67만 원</span> — 환자 1인당 매출이 이 금액을 넘으면 구독료를 회수합니다.": {
+  "en": "Break-even revenue per patient <span id=\"r5\" style=\"color:var(--mint)\">KRW 0.67M</span>. Above this amount per patient, the subscription pays for itself.",
+  "zh": "盈亏平衡客单价 <span id=\"r5\" style=\"color:var(--mint)\">67万韩元</span>。人均患者收入超过该金额即可收回订阅费。"
+ },
+ "전환율·내원율·객단가는 입력한 가정값이며 클라우드호스피탈이 보장하는 수치가 아닙니다. 재방문·소개 환자 매출과 의료 이익률은 반영하지 않았습니다.": {
+  "en": "Conversion, visit rate and revenue per patient are the assumptions you enter, not figures CloudHospital guarantees. Repeat and referred-patient revenue and medical margins are not reflected.",
+  "zh": "转化率、到院率、客单价均为您输入的假设值，并非 CloudHospital 保证的数值。未计入复诊、转介绍患者收入及医疗利润率。"
+ },
+ "계약부터 오픈까지 약 4주, <b>그 뒤 12개월을 숫자로 보고합니다.</b>": {
+  "en": "About four weeks from contract to launch, <b>then 12 months reported in numbers.</b>",
+  "zh": "从签约到上线约 4 周，<b>之后 12 个月用数字汇报。</b>"
+ },
+ "필요 서류는 사업자등록증 사본과 전자계약서 서명용 이메일, 두 가지입니다.": {
+  "en": "Two documents are needed: a copy of the business registration and an email address for e-signature.",
+  "zh": "所需材料只有两项：营业执照副本和用于电子签约的邮箱。"
+ },
+ "진료과 Tier 확정": {
+  "en": "Set the specialty tier",
+  "zh": "确定科室等级"
+ },
+ "연간 클릭 목표 설정, 계약서에 기준 명시.": {
+  "en": "Set the annual click target and state the basis in the contract.",
+  "zh": "设定年度点击目标，并在合同中写明标准。"
+ },
+ "구축 · 연동": {
+  "en": "Build and connect",
+  "zh": "搭建 · 对接"
+ },
+ "플로우사이트 구축, GSC·GA4 연동. 연동일이 측정 시작일.": {
+  "en": "Build the FlowSite and connect GSC·GA4. Measurement starts on the connection date.",
+  "zh": "搭建 FlowSite，对接 GSC·GA4。对接日即计量起始日。"
+ },
+ "SEO · GEO 운영": {
+  "en": "SEO · GEO operation",
+  "zh": "SEO · GEO 运营"
+ },
+ "콘텐츠 운영, 수정·업데이트, 월간 누적 달성률 리포트.": {
+  "en": "Content operation, edits and updates, monthly cumulative progress report.",
+  "zh": "内容运营、修改更新、月度累计达成率报告。"
+ },
+ "12개월 평가": {
+  "en": "12-month review",
+  "zh": "12 个月评估"
+ },
+ "GSC 누적 클릭과 목표 비교. 미달 시 달성 시점까지 무료 운영.": {
+  "en": "Compare cumulative GSC clicks with the target. If short, free operation until reached.",
+  "zh": "对比 GSC 累计点击与目标。未达标则免费运营直至达标。"
+ },
+ "원장님이 계약 전에 <b>반드시 물어보셔야 할 질문입니다.</b>": {
+  "en": "Questions to ask <b>before you sign.</b>",
+  "zh": "签约之前<b>一定要问的问题。</b>"
+ },
+ "플로우사이트란 무엇입니까?": {
+  "en": "What is a FlowSite?",
+  "zh": "什么是 FlowSite？"
+ },
+ "플로우사이트(FlowSite)는 병원 홈페이지, 블로그, SEO, GEO(생성형 AI 최적화), 메신저 상담을 하나로 묶어 환자 유입이 흐르도록 설계한 병원 전용 사이트입니다. 클라우드호스피탈이 제공하며, 연간 검색 클릭 목표를 계약서에 명시합니다.": {
+  "en": "FlowSite is a clinic-only site that combines the homepage, blog, SEO, GEO (generative AI optimization) and messenger consultation so that patient traffic flows. It is provided by CloudHospital, and the annual search-click target is stated in the contract.",
+  "zh": "FlowSite 是把医院官网、博客、SEO、GEO（生成式 AI 优化）和即时通讯咨询整合在一起、让患者流量流动起来的医院专用站点。由 CloudHospital 提供，并在合同中写明年度搜索点击目标。"
+ },
+ "클릭 수가 환자 수를 보장합니까?": {
+  "en": "Do clicks guarantee patients?",
+  "zh": "点击数能保证患者数吗？"
+ },
+ "아닙니다. 계약서에 명시하는 지표는 Google Search Console 검색 클릭 수입니다. 클릭이 문의와 내원으로 이어지는 비율은 진료과, 객단가, 상담 응대 속도에 따라 달라집니다. 손익 계산기에서 병원 수치로 확인하십시오.": {
+  "en": "No. The metric in the contract is Google Search Console search clicks. How many clicks become inquiries and visits depends on specialty, revenue per patient and response speed. Check with your own figures in the break-even calculator.",
+  "zh": "不能。合同写明的指标是 Google Search Console 搜索点击数。点击转化为咨询和到院的比例，取决于科室、客单价和咨询响应速度。请在盈亏测算器中用贵院数字确认。"
+ },
+ "목표에 미달하면 환불됩니까?": {
+  "en": "Is there a refund if the target is missed?",
+  "zh": "未达标会退款吗？"
+ },
+ "환불이 아니라 운영 연장입니다. 12개월 누적 클릭이 목표에 미달하면, 목표 달성 시점까지 구독료 없이 SEO·GEO 운영과 업데이트를 계속 제공합니다. Synolink Inbox 사용료는 이 기간에도 사용량에 따라 과금됩니다.": {
+  "en": "It is an extension of operation, not a refund. If cumulative clicks over 12 months fall short, SEO and GEO operation and updates continue with no subscription fee until the target is reached. Synolink Inbox remains billed by usage during this period.",
+  "zh": "不是退款，而是延长运营。12 个月累计点击未达标时，免订阅费继续提供 SEO、GEO 运营和更新，直至达标。此期间 Synolink Inbox 仍按使用量计费。"
+ },
+ "네이버 플레이스·지도·예약 앱 관리도 포함됩니까?": {
+  "en": "Does it include Naver Place, map and booking-app management?",
+  "zh": "包含 Naver Place、地图、预约 App 的管理吗？"
+ },
+ "포함되지 않습니다. 플로우사이트는 병원 홈페이지 기준 최적화이며, 외부 앱·지도 플랫폼의 등록·운영 대행은 범위 밖입니다. 다만 진료시간·위치·가격 정보를 앱·지도와 동일하게 정리해 정보 일관성을 맞춥니다.": {
+  "en": "No. FlowSite optimizes the clinic homepage; registering and operating external apps and map platforms is out of scope. We do align hours, location and price information with what those apps and maps show.",
+  "zh": "不包含。FlowSite 以医院官网为基准进行优化，外部 App、地图平台的登记和代运营不在范围内。但会把门诊时间、位置、价格信息整理得与 App、地图一致。"
+ },
+ "기존 홈페이지가 있는데 새로 만들어야 합니까?": {
+  "en": "We already have a homepage. Do we need a new one?",
+  "zh": "已经有官网了，还需要重新做吗？"
+ },
+ "병원 상황에 따라 다릅니다. 무료 진단에서 현재 홈페이지의 검색 색인 상태와 AI 인식 여부를 먼저 확인한 뒤, 병행·이전 방식을 상담에서 정합니다.": {
+  "en": "It depends on the clinic. The free diagnosis first checks how your current homepage is indexed and whether AI recognizes it, then we decide in consultation whether to run in parallel or migrate.",
+  "zh": "视医院情况而定。免费诊断会先确认现有官网的搜索收录状态和 AI 识别情况，再在咨询中确定并行还是迁移。"
+ },
+ "해외 환자용 다국어 홈페이지도 됩니까?": {
+  "en": "Can it include multilingual pages for overseas patients?",
+  "zh": "可以做面向海外患者的多语言官网吗？"
+ },
+ "플로우사이트는 한국어 전용입니다. 해외 다국어 홈페이지와 해외 환자 유치는 클라우드호스피탈의 PB Plan 또는 Scale-up Plan으로 진행하며, 다국어만 따로 추가할 수는 없습니다.": {
+  "en": "FlowSite is Korean-language only. Multilingual sites and overseas patient acquisition run under the CloudHospital PB Plan or Scale-up Plan; other languages cannot be added on their own.",
+  "zh": "FlowSite 仅限韩文。海外多语言官网和海外患者引流通过 CloudHospital 的 PB Plan 或 Scale-up Plan 进行，不能单独追加多语言。"
+ },
+ "의료광고 심의와 게시 책임은 누구에게 있습니까?": {
+  "en": "Who is responsible for medical-ad review and publication?",
+  "zh": "医疗广告审议和发布责任由谁承担？"
+ },
+ "의료광고 사전심의 대상 여부와 최종 게시 책임은 의료기관에 있습니다. 클라우드호스피탈은 운영 중 의료법 제56조 등 기준의 표현 검토를 지원합니다.": {
+  "en": "Whether prior review applies and final responsibility for publication rest with the medical institution. CloudHospital supports wording review under Article 56 of the Korean Medical Service Act during operation.",
+  "zh": "是否属于事前审议对象以及最终发布责任在医疗机构。CloudHospital 在运营中提供依据韩国《医疗法》第 56 条等标准的用语审核支持。"
+ },
+ "계약 전에 숫자부터 보십시오. <b>우리 병원 검색·AI 노출, 무료로 진단합니다.</b>": {
+  "en": "See the numbers before you sign. <b>We diagnose your clinic's search and AI visibility at no charge.</b>",
+  "zh": "签约前先看数字。<b>免费诊断贵院的搜索与 AI 曝光。</b>"
+ },
+ "병원명과 진료과만 보내주시면 현재 검색 노출과 AI 인식 상태를 확인해 회신드립니다. 진단 결과를 보고 판단하셔도 늦지 않습니다.": {
+  "en": "Send the clinic name and specialty and we will check current search exposure and AI recognition and reply. You can decide after seeing the result.",
+  "zh": "只需发来医院名称和科室，我们会确认目前的搜索曝光和 AI 识别状态并回复。看完诊断结果再判断也不迟。"
+ },
+ "<span class=\"label\">전화</span><strong>010-6735-5659</strong>": {
+  "en": "<span class=\"label\">Phone</span><strong>+82 10-6735-5659</strong>",
+  "zh": "<span class=\"label\">电话</span><strong>+82 10-6735-5659</strong>"
+ },
+ "<span class=\"label\">이메일로 진단 신청</span><strong>003@icloudhospital.com</strong>": {
+  "en": "<span class=\"label\">Request by email</span><strong>003@icloudhospital.com</strong>",
+  "zh": "<span class=\"label\">邮件申请诊断</span><strong>003@icloudhospital.com</strong>"
+ },
+ "<span class=\"label\">담당</span><strong>윤제우 CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">클라우드호스피탈 전략최고책임자</span>": {
+  "en": "<span class=\"label\">Contact</span><strong>Noah Yun, CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">Chief Strategy Officer, CloudHospital</span>",
+  "zh": "<span class=\"label\">负责人</span><strong>尹济宇 CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">CloudHospital 首席战略官</span>"
+ },
+ "FlowSite 2.0 by CloudHospital · 클라우드호스피탈 주식회사 · 서울특별시 강남구 테헤란로 79길 6, 5층 · icloudhospital.com": {
+  "en": "FlowSite 2.0 by CloudHospital · CloudHospital Inc. · 5F, 6 Teheran-ro 79-gil, Gangnam-gu, Seoul, Korea · icloudhospital.com",
+  "zh": "FlowSite 2.0 by CloudHospital · CloudHospital 株式会社 · 韩国首尔市江南区德黑兰路79街6号5层 · icloudhospital.com"
+ },
+ "본 페이지의 가격·클릭 목표는 2026 KR Package 제안서 기준이며 VAT 별도입니다. 세부 조건은 계약서를 따릅니다. 인용 통계의 출처와 조사 대상은 각 항목에 표기했습니다.": {
+  "en": "This page describes the Korea-market offering: Korean-language sites for clinics in Korea, prices in KRW based on the 2026 KR Package proposal, VAT excluded. Pricing and terms for other countries are quoted separately. Detailed terms follow the contract. Sources and survey populations are noted with each statistic.",
+  "zh": "本页介绍的是面向韩国市场的产品：为韩国境内医院搭建韩文站点，价格以 2026 KR Package 提案为准，以韩元计、不含增值税，点击按 Google 搜索计量。其他国家的价格与条件另行报价。具体条件以合同为准。引用统计的来源和调查对象已在各项中注明。"
+ },
+ "<a class=\"btn line\" href=\"tel:+821067355659\">전화 상담</a><a class=\"btn mint\" href=\"#contact\">무료 진단 신청</a>": {
+  "en": "<a class=\"btn line\" href=\"tel:+821067355659\">Call</a><a class=\"btn mint\" href=\"#contact\">Free diagnosis</a>",
+  "zh": "<a class=\"btn line\" href=\"tel:+821067355659\">电话咨询</a><a class=\"btn mint\" href=\"#contact\">申请免费诊断</a>"
+ },
+ "<a class=\"btn mint\" href=\"#contact\">우리 병원 검색·AI 노출 무료 진단</a>": {
+  "en": "<a class=\"btn mint\" href=\"#contact\">Free search &amp; AI visibility diagnosis</a>",
+  "zh": "<a class=\"btn mint\" href=\"#contact\">免费诊断本院搜索与 AI 曝光</a>"
+ },
+ "<a class=\"btn line\" href=\"#only\">플로우사이트만 가능한 6가지</a>": {
+  "en": "<a class=\"btn line\" href=\"#only\">Six things only this contract covers</a>",
+  "zh": "<a class=\"btn line\" href=\"#only\">这份合同独有的 6 项</a>"
+ }
+}

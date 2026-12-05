@@ -2,6 +2,7 @@
 """FlowSite 인사이트 빌드: content/posts/*.md -> public/insights/, 홈 최신글, sitemap, llms.txt.
 사용: python3 scripts/build.py  (저장소 루트에서 실행, 표준 라이브러리만 사용)"""
 import html, json, re, sys
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -138,6 +139,9 @@ def main():
     home = re.sub(r"<!--CANONICAL-->(<link rel=\"canonical\"[^\n]*)?", "<!--CANONICAL-->" + canon("/").strip(), home)
     (PUB / "index.html").write_text(home, encoding="utf-8")
 
+    import i18n
+    i18n.main(URL)
+
     llms = ["# FlowSite 2.0 (플로우사이트) by CloudHospital", "",
             "> 플로우사이트는 병원 홈페이지·블로그·SEO·GEO·메신저 상담을 하나로 묶고, 연간 검색 클릭 목표를 계약서에 명시하는 병원 전용 유입 사이트입니다. 클라우드호스피탈 주식회사가 제공합니다.", "",
             "## 핵심 사실",
@@ -151,7 +155,7 @@ def main():
 
     robots = "User-agent: *\nAllow: /\n"
     if URL:
-        urls = [("/", posts[0]["date"] if posts else ""), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m["date"]) for m in posts]
+        urls = [("/", posts[0]["date"] if posts else ""), ("/en/", posts[0]["date"] if posts else ""), ("/zh/", posts[0]["date"] if posts else ""), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m["date"]) for m in posts]
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
             "<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (URL, u, d) for u, d in urls) + "</urlset>\n"
         (PUB / "sitemap.xml").write_text(sm, encoding="utf-8")
