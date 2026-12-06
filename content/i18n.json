@@ -847,17 +847,9 @@
   "en": "Send the clinic name and specialty and we will check current search exposure and AI recognition and reply. You can decide after seeing the result.",
   "zh": "只需发来医院名称和科室，我们会确认目前的搜索曝光和 AI 识别状态并回复。看完诊断结果再判断也不迟。"
  },
- "<span class=\"label\">전화</span><strong>010-6735-5659</strong>": {
-  "en": "<span class=\"label\">Phone</span><strong>+82 10-6735-5659</strong>",
-  "zh": "<span class=\"label\">电话</span><strong>+82 10-6735-5659</strong>"
- },
  "<span class=\"label\">이메일로 진단 신청</span><strong>003@icloudhospital.com</strong>": {
   "en": "<span class=\"label\">Request by email</span><strong>003@icloudhospital.com</strong>",
   "zh": "<span class=\"label\">邮件申请诊断</span><strong>003@icloudhospital.com</strong>"
- },
- "<span class=\"label\">담당</span><strong>윤제우 CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">클라우드호스피탈 전략최고책임자</span>": {
-  "en": "<span class=\"label\">Contact</span><strong>Noah Yun, CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">Chief Strategy Officer, CloudHospital</span>",
-  "zh": "<span class=\"label\">负责人</span><strong>尹济宇 CSO</strong><span style=\"color:#C8D5F6;font-size:14px\">CloudHospital 首席战略官</span>"
  },
  "FlowSite 2.0 by CloudHospital · 클라우드호스피탈 주식회사 · 서울특별시 강남구 테헤란로 79길 6, 5층 · icloudhospital.com": {
   "en": "FlowSite 2.0 by CloudHospital · CloudHospital Inc. · 5F, 6 Teheran-ro 79-gil, Gangnam-gu, Seoul, Korea · icloudhospital.com",
@@ -878,5 +870,13 @@
  "<a class=\"btn line\" href=\"#only\">플로우사이트만 가능한 6가지</a>": {
   "en": "<a class=\"btn line\" href=\"#only\">Six things only this contract covers</a>",
   "zh": "<a class=\"btn line\" href=\"#only\">这份合同独有的 6 项</a>"
+ },
+ "<span class=\"label\">카카오톡 문의</span><strong>010-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">카카오톡에서 이 번호를 친구 추가한 뒤 문의</span>": {
+  "en": "<span class=\"label\">KakaoTalk</span><strong>+82 10-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">Add this number as a friend on KakaoTalk, then message us</span>",
+  "zh": "<span class=\"label\">KakaoTalk 咨询</span><strong>+82 10-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">在 KakaoTalk 中添加此号码为好友后咨询</span>"
+ },
+ "<span class=\"label\">전화 문의</span><strong>010-6735-5659</strong>": {
+  "en": "<span class=\"label\">Phone</span><strong>+82 10-6735-5659</strong>",
+  "zh": "<span class=\"label\">电话</span><strong>+82 10-6735-5659</strong>"
  }
 }

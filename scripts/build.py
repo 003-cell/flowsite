@@ -149,7 +149,7 @@ def main():
             "- 측정: Google Search Console 검색 클릭, GA4 교차 검증, 연동일부터 12개월 누적. 유료 광고·직접 유입·봇 제외.",
             "- 목표 미달 시: 달성 시점까지 구독료 없이 SEO·GEO 운영 지속(환불 아님). Synolink Inbox 사용료는 별도.",
             "- 클릭 수는 환자 수를 보장하지 않습니다. 한국어 전용이며 외부 지도·예약 앱 운영 대행은 포함하지 않습니다.",
-            "- 문의: 윤제우 CSO, 003@icloudhospital.com, 010-6735-5659", "", "## 인사이트"]
+            "- 문의: 전화 010-6735-5659, 카카오톡(같은 번호로 친구 추가), 003@icloudhospital.com", "", "## 인사이트"]
     llms += ["- [%s](%s/insights/%s/): %s" % (m["title"], URL, m["slug"], m["description"]) for m in posts]
     (PUB / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
 
