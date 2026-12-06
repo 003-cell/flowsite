@@ -871,12 +871,12 @@
   "en": "<a class=\"btn line\" href=\"#only\">Six things only this contract covers</a>",
   "zh": "<a class=\"btn line\" href=\"#only\">这份合同独有的 6 项</a>"
  },
- "<span class=\"label\">카카오톡 문의</span><strong>010-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">카카오톡에서 이 번호를 친구 추가한 뒤 문의</span>": {
-  "en": "<span class=\"label\">KakaoTalk</span><strong>+82 10-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">Add this number as a friend on KakaoTalk, then message us</span>",
-  "zh": "<span class=\"label\">KakaoTalk 咨询</span><strong>+82 10-6735-5659</strong><span style=\"color:#C8D5F6;font-size:14px\">在 KakaoTalk 中添加此号码为好友后咨询</span>"
- },
  "<span class=\"label\">전화 문의</span><strong>010-6735-5659</strong>": {
   "en": "<span class=\"label\">Phone</span><strong>+82 10-6735-5659</strong>",
   "zh": "<span class=\"label\">电话</span><strong>+82 10-6735-5659</strong>"
+ },
+ "<span class=\"label\">카카오톡 상담</span><strong>카카오톡으로 상담하기</strong><span style=\"font-size:14px\">상담 링크 준비 중</span>": {
+  "en": "<span class=\"label\">KakaoTalk</span><strong>Chat on KakaoTalk</strong><span style=\"font-size:14px\">Chat link coming soon</span>",
+  "zh": "<span class=\"label\">KakaoTalk 咨询</span><strong>通过 KakaoTalk 咨询</strong><span style=\"font-size:14px\">咨询链接即将开通</span>"
  }
 }
