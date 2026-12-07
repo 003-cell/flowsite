@@ -71,12 +71,19 @@ def frame(i, n, caption, sub, last):
     x0, x1 = 80, W - 80
     d.rounded_rectangle((x0, H - 250, x1, H - 240), 5, fill=(30, 52, 130))
     d.rounded_rectangle((x0, H - 250, x0 + (x1 - x0) * (i + 1) // n, H - 240), 5, fill=MINT)
-    d.text((80, H - 210), "출처: CloudHospital 「Code Red, Golden Hour」(2026) 인용 · 해외 조사 기준", font=font(26), fill=B200)
+    d.text((80, H - 210), SOURCE, font=font(26), fill=B200)
     return im
 
 
+SOURCE = "출처: CloudHospital 「Code Red, Golden Hour」(2026) 인용 · 해외 조사 기준"  # 기본값
+
+
 def parse(date):
+    global SOURCE
     md = (ROOT / "content/social" / (date + ".md")).read_text(encoding="utf-8")
+    m = re.search(r"^영상 출처 표기:\s*(.+?)\s*$", md, re.M)  # 팩에 이 줄이 있으면 하단 출처를 교체
+    if m:
+        SOURCE = "출처: " + m.group(1)
     rows = re.findall(r"^\|\s*(\d+)\s*[–-]\s*(\d+)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*$", md, re.M)
     if not rows:
         sys.exit("대본 표를 찾지 못함: content/social/%s.md" % date)
