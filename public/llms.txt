@@ -10,6 +10,7 @@
 - 문의: 전화 010-6735-5659, 003@icloudhospital.com, 카카오톡 상담(사이트 문의란)
 
 ## 인사이트
+- [병원 서치콘솔 5분 점검법, Google Search Console로 검색 유입 확인하기](https://www.iflowsite.com/insights/hospital-search-console-5-minute-check/): 병원 서치콘솔(Google Search Console) 실적 보고서에서 클릭수·노출수·CTR·평균 게재순위 4개 숫자와 쿼리 탭만 보면 병원 홈페이지의 검색 유입을 5분 안에 확인할 수 있습니다. 확인 순서와 해석 기준을 정리했습니다.
 - [병원 블로그 대행 월 대행료, 클릭당 얼마인지 계산하는 법](https://www.iflowsite.com/insights/hospital-blog-agency-cost-per-click/): 병원 블로그 대행 계약에는 포스팅 건수만 있고 유입 숫자는 없습니다. 월 대행료를 연간 검색 클릭으로 나눠 클릭당 단가를 구하는 계산식, 분모를 확인하는 화면, 다른 채널과 같은 표에서 비교하는 방법을 정리했습니다.
 - [병원 홈페이지 견적서에서 반드시 확인할 6가지](https://www.iflowsite.com/insights/hospital-website-quote-checklist/): 병원 홈페이지 견적은 페이지 수와 납품일만 적는 경우가 많습니다. 검색의 69%가 클릭 없이 끝나는 지금, 견적서에서 유입 지표·측정 도구·소유권·텍스트 구조·운영비·미달 시 조치 6가지를 확인하는 방법을 정리했습니다.
 - [병원 검색광고를 끄면 유입이 0이 되는 구조와 대안](https://www.iflowsite.com/insights/hospital-search-ads-off-alternative/): 병원 검색광고는 광고비를 내는 동안만 유입이 생깁니다. 검색의 69%가 클릭 없이 끝나는 지금, 광고 유입과 자연 검색 유입의 구조 차이, 클릭 단가 비교법, 병행 순서를 정리했습니다.
