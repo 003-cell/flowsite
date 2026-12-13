@@ -116,7 +116,9 @@ def main():
             frame(i, len(rows), cap, "", False).save(out / (date + ".jpg"), quality=90)  # 썸네일
         seg = tmp / ("s%02d.part.mp4" % i)
         t = durs[i]
-        vf = "format=yuv420p,loop=-1:1,trim=duration=%.3f,fade=t=in:st=0:d=0.25" % t
+        vf = "format=yuv420p,loop=-1:1,trim=duration=%.3f" % t
+        if i:  # 첫 장면은 페이드 없이 시작: 인스타 릴스 커버가 0초 프레임(검은 화면)으로 잡히는 것을 막는다
+            vf += ",fade=t=in:st=0:d=0.25"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(png), "-vf", vf] + ENC + [str(seg)], check=True)
         done = tmp / ("s%02d.mp4" % i)
         seg.rename(done)
