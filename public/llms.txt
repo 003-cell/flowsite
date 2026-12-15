@@ -10,6 +10,7 @@
 - 문의: 전화 010-6735-5659, 003@icloudhospital.com, 카카오톡 상담(사이트 문의란)
 
 ## 인사이트
+- [병원 홈페이지 구성, 반드시 텍스트로 넣어야 할 정보 7가지](https://www.iflowsite.com/insights/hospital-website-7-text-essentials/): 병원 홈페이지 구성에서 검색과 AI가 읽는 것은 이미지가 아니라 텍스트입니다. AI가 추천한 곳의 정보가 평균 133건, 추천되지 않은 곳이 11건인 지금, 텍스트로 넣어야 할 정보 7가지와 5분 점검법을 정리했습니다.
 - [병원 광고 단가 비교법, 클릭당 1,440원은 싼가 비싼가](https://www.iflowsite.com/insights/hospital-ad-cost-per-click-comparison/): 병원 광고 단가는 채널마다 계산 기준이 달라 그대로는 비교되지 않습니다. 검색광고 평균 클릭 비용과 유입 사이트의 클릭당 1,992원~약 1,440원을 같은 표, 같은 기간에 놓고 비교하는 4단계를 정리했습니다.
 - [병원 야간 상담 공백, 건강 상담 10건 중 7건은 진료 시간 밖입니다](https://www.iflowsite.com/insights/hospital-after-hours-inquiry/): 병원 야간 상담은 인력이 아니라 접수 구조의 문제입니다. OpenAI 2026년 1월 보고서에서 ChatGPT 건강 상담 10건 중 7건이 진료 시간 밖에 일어났습니다. 진료 시간 밖 문의를 병원 숫자로 점검하는 방법을 정리했습니다.
 - [AI 병원 추천, AI가 병원을 고르는 3단계 관문](https://www.iflowsite.com/insights/ai-hospital-recommendation-3-gates/): AI 병원 추천은 읽기·확인·일치 3단계 관문을 거칩니다. 미국 성인 992명 조사에서 의사 선택에 가장 큰 영향을 준 채널이 AI(36%)인 지금, 병원이 관문별로 점검할 항목을 정리했습니다.
