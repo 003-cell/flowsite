@@ -32,8 +32,25 @@ def md(body):
             lst = None
 
     in_faq = False
+    tbl = []
+
+    def flush_tbl():
+        rows = [[c.strip() for c in r.strip("|").split("|")] for r in tbl if not re.match(r"^\|[\s:\-|]+\|$", r)]
+        if rows:
+            out.append('<div class="tw"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+                "".join("<th>%s</th>" % inline(c) for c in rows[0]),
+                "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(c) for c in r) for r in rows[1:])))
+        tbl.clear()
+
     for line in body.splitlines() + [""]:
         t = line.strip()
+        if t.startswith("|") and t.endswith("|"):
+            if buf or lst:
+                flush()
+            tbl.append(t)
+            continue
+        if tbl:
+            flush_tbl()
         if not t:
             if q and buf:
                 faq.append((q, " ".join(buf)))
@@ -91,7 +108,8 @@ HEAD = """<!DOCTYPE html>
 <meta name="theme-color" content="#031A65">{canon}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/800.css">
-<link rel="stylesheet" href="/assets/article.css">{ld}
+<link rel="stylesheet" href="/assets/article.css">
+<link rel="alternate" type="application/rss+xml" title="FlowSite 인사이트" href="/rss.xml">{ld}
 </head><body>
 <nav><div class="wrap"><a class="brand" href="/"><span class="en">Flow<i>Site</i> 2.0</span><span>by CloudHospital</span></a><a class="btn" href="/#contact">무료 진단 신청</a></div></nav>
 """
@@ -111,24 +129,43 @@ def ld(obj):
 
 def main():
     posts = sorted((parse(p) for p in (ROOT / "content/posts").glob("*.md")), key=lambda m: (m["date"], m["slug"]), reverse=True)
-    for m in posts:
+    card = lambda m: '<a class="card" href="/insights/%s/"><time datetime="%s">%s</time><h3>%s</h3><p>%s</p></a>' % (
+        m["slug"], m["date"], m["date"].replace("-", "."), E(m["title"]), E(m["description"]))
+
+    def related(m):
+        toks = set(re.findall(r"[가-힣A-Za-z]{2,}", m["title"] + " " + m.get("keyword", ""))) - {"병원", "홈페이지", "가지", "방법"}
+        scored = sorted((p for p in posts if p is not m), key=lambda p: (
+            -len(toks & set(re.findall(r"[가-힣A-Za-z]{2,}", p["title"] + " " + p.get("keyword", "")))), p["date"]), reverse=False)
+        return scored[:3]
+
+    for i, m in enumerate(posts):
         path = "/insights/%s/" % m["slug"]
+        mod = m.get("updated") or m["date"]
         graph = [{"@type": "Article", "headline": m["title"], "description": m["description"], "datePublished": m["date"],
-                  "dateModified": m["date"], "inLanguage": "ko", "author": {"@type": "Organization", "name": "CloudHospital"},
+                  "dateModified": mod, "inLanguage": "ko", "mainEntityOfPage": URL + path, "author": {"@type": "Organization", "name": "CloudHospital"},
                   "publisher": {"@type": "Organization", "name": "CloudHospital", "url": "https://icloudhospital.com"}}]
         if m["faq"]:
             graph.append({"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a.replace("**", "")}} for q, a in m["faq"]]})
+        graph.append({"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "FlowSite", "item": URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "인사이트", "item": URL + "/insights/"},
+            {"@type": "ListItem", "position": 3, "name": m["title"], "item": URL + path}]})
+        newer = posts[i - 1] if i > 0 else None
+        older = posts[i + 1] if i + 1 < len(posts) else None
+        nav = '<nav class="pn wrap" aria-label="이전·다음 글">%s%s</nav>' % (
+            '<a href="/insights/%s/"><span>이전 글</span>%s</a>' % (older["slug"], E(older["title"])) if older else "<span></span>",
+            '<a href="/insights/%s/"><span>다음 글</span>%s</a>' % (newer["slug"], E(newer["title"])) if newer else "<span></span>")
+        rel = '<section class="wrap rel"><h2>함께 읽으면 좋은 글</h2><div class="list">%s</div></section>\n%s\n' % ("\n".join(card(r) for r in related(m)), nav)
+        upd = (' · 업데이트 <time datetime="%s">%s</time>' % (mod, mod.replace("-", "."))) if mod != m["date"] else ""
         page = HEAD.format(title=E(m["title"]), desc=E(m["description"]), ogtype="article", canon=canon(path),
                            ld=ld({"@context": "https://schema.org", "@graph": graph}))
-        page += '<main><article class="wrap"><p class="crumb"><a href="/insights/">인사이트</a> · <time datetime="%s">%s</time></p><h1>%s</h1>\n%s\n</article></main>\n' % (
-            m["date"], m["date"].replace("-", "."), E(m["title"]), m["html"]) + FOOT
+        page += '<main><article class="wrap"><p class="crumb"><a href="/insights/">인사이트</a> · <time datetime="%s">%s</time>%s</p><h1>%s</h1>\n%s\n</article>\n%s</main>\n' % (
+            m["date"], m["date"].replace("-", "."), upd, E(m["title"]), m["html"], rel) + FOOT
         d = PUB / "insights" / m["slug"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page, encoding="utf-8")
 
-    card = lambda m: '<a class="card" href="/insights/%s/"><time datetime="%s">%s</time><h3>%s</h3><p>%s</p></a>' % (
-        m["slug"], m["date"], m["date"].replace("-", "."), E(m["title"]), E(m["description"]))
     idx = HEAD.format(title="병원 유입 인사이트", desc="병원 검색·AI 노출에 관한 원장님의 질문을 매일 한 편씩 숫자와 출처로 답합니다.",
                       ogtype="website", canon=canon("/insights/"), ld="")
     idx += '<main><div class="wrap"><p class="crumb">INSIGHTS</p><h1>병원 유입 인사이트</h1><p class="answer">병원 검색·AI 노출에 관한 질문 하나를 매일 숫자와 출처로 답합니다.</p><div class="list">%s</div></div></main>\n' % "\n".join(map(card, posts)) + FOOT
@@ -153,9 +190,18 @@ def main():
     llms += ["- [%s](%s/insights/%s/): %s" % (m["title"], URL, m["slug"], m["description"]) for m in posts]
     (PUB / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
 
+    if URL:
+        from email.utils import format_datetime
+        from datetime import datetime, timezone, timedelta
+        kst = timezone(timedelta(hours=9))
+        items = "".join("<item><title>%s</title><link>%s/insights/%s/</link><guid>%s/insights/%s/</guid><pubDate>%s</pubDate><description>%s</description></item>\n" % (
+            E(m["title"]), URL, m["slug"], URL, m["slug"],
+            format_datetime(datetime.strptime(m["date"], "%Y-%m-%d").replace(hour=7, minute=30, tzinfo=kst)), E(m["description"])) for m in posts[:50])
+        (PUB / "rss.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>FlowSite 병원 유입 인사이트</title><link>%s/insights/</link><description>병원 검색·AI 노출에 관한 원장님의 질문을 매일 한 편씩 숫자와 출처로 답합니다.</description><language>ko</language>\n%s</channel></rss>\n' % (URL, items), encoding="utf-8")
+
     robots = "User-agent: *\nAllow: /\n"
     if URL:
-        urls = [("/", posts[0]["date"] if posts else ""), ("/en/", posts[0]["date"] if posts else ""), ("/zh/", posts[0]["date"] if posts else ""), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m["date"]) for m in posts]
+        urls = [("/", posts[0]["date"] if posts else ""), ("/en/", posts[0]["date"] if posts else ""), ("/zh/", posts[0]["date"] if posts else ""), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m.get("updated") or m["date"]) for m in posts]
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
             "<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (URL, u, d) for u, d in urls) + "</urlset>\n"
         (PUB / "sitemap.xml").write_text(sm, encoding="utf-8")
