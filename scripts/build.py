@@ -105,7 +105,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:type" content="{ogtype}"><meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="FlowSite 2.0 by CloudHospital">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
-<meta name="theme-color" content="#031A65">{canon}
+{ogimg}<meta name="theme-color" content="#031A65">{canon}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5/800.css">
 <link rel="stylesheet" href="/assets/article.css">
@@ -117,6 +117,14 @@ FOOT = """<aside class="cta"><div class="wrap"><h2>계약 전에 숫자부터 �
 <footer><div class="wrap"><p>FlowSite 2.0 by CloudHospital · 클라우드호스피탈 주식회사 · icloudhospital.com</p><p>© 2026 CloudHospital. All rights reserved.</p></div></footer>
 </body></html>
 """
+
+
+def ogimg():
+    if not URL:
+        return ""
+    return ('<meta property="og:image" content="%s/assets/og.png"><meta property="og:image:width" content="1200">'
+            '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="FlowSite 2.0 by CloudHospital">'
+            '<meta name="twitter:card" content="summary_large_image">\n') % URL
 
 
 def canon(path):
@@ -142,7 +150,7 @@ def main():
         path = "/insights/%s/" % m["slug"]
         mod = m.get("updated") or m["date"]
         graph = [{"@type": "Article", "headline": m["title"], "description": m["description"], "datePublished": m["date"],
-                  "dateModified": mod, "inLanguage": "ko", "mainEntityOfPage": URL + path, "author": {"@type": "Organization", "name": "CloudHospital"},
+                  "dateModified": mod, "inLanguage": "ko", "image": URL + "/assets/og.png", "mainEntityOfPage": URL + path, "author": {"@type": "Organization", "name": "CloudHospital"},
                   "publisher": {"@type": "Organization", "name": "CloudHospital", "url": "https://icloudhospital.com"}}]
         if m["faq"]:
             graph.append({"@type": "FAQPage", "mainEntity": [
@@ -158,7 +166,7 @@ def main():
             '<a href="/insights/%s/"><span>다음 글</span>%s</a>' % (newer["slug"], E(newer["title"])) if newer else "<span></span>")
         rel = '<section class="wrap rel"><h2>함께 읽으면 좋은 글</h2><div class="list">%s</div></section>\n%s\n' % ("\n".join(card(r) for r in related(m)), nav)
         upd = (' · 업데이트 <time datetime="%s">%s</time>' % (mod, mod.replace("-", "."))) if mod != m["date"] else ""
-        page = HEAD.format(title=E(m["title"]), desc=E(m["description"]), ogtype="article", canon=canon(path),
+        page = HEAD.format(title=E(m["title"]), desc=E(m["description"]), ogtype="article", ogimg=ogimg(), canon=canon(path),
                            ld=ld({"@context": "https://schema.org", "@graph": graph}))
         page += '<main><article class="wrap"><p class="crumb"><a href="/insights/">인사이트</a> · <time datetime="%s">%s</time>%s</p><h1>%s</h1>\n%s\n</article>\n%s</main>\n' % (
             m["date"], m["date"].replace("-", "."), upd, E(m["title"]), m["html"], rel) + FOOT
@@ -167,7 +175,7 @@ def main():
         (d / "index.html").write_text(page, encoding="utf-8")
 
     idx = HEAD.format(title="병원 유입 인사이트", desc="병원 검색·AI 노출에 관한 원장님의 질문을 매일 한 편씩 숫자와 출처로 답합니다.",
-                      ogtype="website", canon=canon("/insights/"), ld="")
+                      ogtype="website", ogimg=ogimg(), canon=canon("/insights/"), ld="")
     idx += '<main><div class="wrap"><p class="crumb">INSIGHTS</p><h1>병원 유입 인사이트</h1><p class="answer">병원 검색·AI 노출에 관한 질문 하나를 매일 숫자와 출처로 답합니다.</p><div class="list">%s</div></div></main>\n' % "\n".join(map(card, posts)) + FOOT
     (PUB / "insights" / "index.html").write_text(idx, encoding="utf-8")
 
@@ -176,8 +184,20 @@ def main():
     home = re.sub(r"<!--CANONICAL-->(<link rel=\"canonical\"[^\n]*)?", "<!--CANONICAL-->" + canon("/").strip(), home)
     (PUB / "index.html").write_text(home, encoding="utf-8")
 
+    # 영어·중국어 페이지에는 최신 글 목록이 없다. 내용이 실제로 바뀐 날에만 사이트맵 수정일을 올린다.
+    from datetime import datetime, timezone, timedelta
+    kst = timezone(timedelta(hours=9))
+    langs = ("/en/", "/zh/")
+    page_of = lambda u: PUB / u.strip("/") / "index.html"
+    before = {u: page_of(u).read_text(encoding="utf-8") if page_of(u).exists() else "" for u in langs}
+    sm_old = (PUB / "sitemap.xml").read_text(encoding="utf-8") if (PUB / "sitemap.xml").exists() else ""
     import i18n
     i18n.main(URL)
+    lang_mod = {}
+    for u in langs:
+        old = re.search(re.escape("<loc>%s%s</loc>" % (URL, u)) + r"<lastmod>([\d-]+)</lastmod>", sm_old)
+        same = before[u] == page_of(u).read_text(encoding="utf-8")
+        lang_mod[u] = old.group(1) if old and same else datetime.now(kst).strftime("%Y-%m-%d")
 
     llms = ["# FlowSite 2.0 (플로우사이트) by CloudHospital", "",
             "> 플로우사이트는 병원 홈페이지·블로그·SEO·GEO·메신저 상담을 하나로 묶고, 연간 검색 클릭 목표를 계약서에 명시하는 병원 전용 유입 사이트입니다. 클라우드호스피탈 주식회사가 제공합니다.", "",
@@ -192,8 +212,6 @@ def main():
 
     if URL:
         from email.utils import format_datetime
-        from datetime import datetime, timezone, timedelta
-        kst = timezone(timedelta(hours=9))
         items = "".join("<item><title>%s</title><link>%s/insights/%s/</link><guid>%s/insights/%s/</guid><pubDate>%s</pubDate><description>%s</description></item>\n" % (
             E(m["title"]), URL, m["slug"], URL, m["slug"],
             format_datetime(datetime.strptime(m["date"], "%Y-%m-%d").replace(hour=7, minute=30, tzinfo=kst)), E(m["description"])) for m in posts[:50])
@@ -201,7 +219,7 @@ def main():
 
     robots = "User-agent: *\nAllow: /\n"
     if URL:
-        urls = [("/", posts[0]["date"] if posts else ""), ("/en/", posts[0]["date"] if posts else ""), ("/zh/", posts[0]["date"] if posts else ""), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m.get("updated") or m["date"]) for m in posts]
+        urls = [("/", posts[0]["date"] if posts else ""), ("/en/", lang_mod["/en/"]), ("/zh/", lang_mod["/zh/"]), ("/insights/", posts[0]["date"] if posts else "")] + [("/insights/%s/" % m["slug"], m.get("updated") or m["date"]) for m in posts]
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
             "<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (URL, u, d) for u, d in urls) + "</urlset>\n"
         (PUB / "sitemap.xml").write_text(sm, encoding="utf-8")
