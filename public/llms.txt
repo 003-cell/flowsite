@@ -10,6 +10,7 @@
 - 문의: 전화 010-6735-5659, 003@icloudhospital.com, 카카오톡 상담(사이트 문의란)
 
 ## 인사이트
+- [플로우사이트란, 웹사이트·블로그와 다른 점 4가지](https://www.iflowsite.com/insights/flowsite-vs-website-vs-blog-differences/): 플로우사이트는 웹사이트·블로그와 계약서에 적는 숫자가 다릅니다. 병원이 사는 것, 미달 시 부담, 확인 화면을 한 표로 비교하고 12개월 클릭당 비용 계산 예시와 계약 전 점검표를 정리했습니다.
 - [병원 홈페이지 리뉴얼, 기존 사이트 병행 5단계](https://www.iflowsite.com/insights/hospital-website-renewal-keep-existing-site-parallel/): 병원 홈페이지 리뉴얼은 전면 교체와 병행 중 하나를 고르는 일입니다. 기존 주소의 검색 클릭을 지키면서 유입 사이트를 함께 운영하는 판단 기준 3가지와 병행 5단계, 계산 예시를 정리했습니다.
 - [병원 플랫폼 등록, AI 인용 절반의 출처 점검법](https://www.iflowsite.com/insights/hospital-platform-listing-ai-citation-check/): 병원 플랫폼 등록은 AI 답변의 출처를 관리하는 일입니다. 해외 조사에서 의료 AI 인용의 52.6%가 디렉터리·리스팅에서 나왔습니다. 등록처 4종류와 일치율 계산, 점검 6단계를 정리했습니다.
 - [병원 상담 메신저, 문의 폼과 응답 속도 차이](https://www.iflowsite.com/insights/hospital-consultation-messenger-vs-inquiry-form-response-time/): 병원 상담 메신저와 문의 폼의 차이는 첫 응답 시간입니다. 미국 기업 2,241곳 점검에서 평균 응답은 42시간이었습니다. 응답 시간을 재는 법과 메신저 연결 5단계를 정리했습니다.
