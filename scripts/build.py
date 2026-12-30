@@ -174,8 +174,18 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page, encoding="utf-8")
 
+    idx_graph = [
+        {"@type": "CollectionPage", "name": "병원 유입 인사이트", "url": URL + "/insights/", "inLanguage": "ko",
+         "publisher": {"@type": "Organization", "name": "CloudHospital", "url": "https://icloudhospital.com"},
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": n, "name": m["title"], "url": "%s/insights/%s/" % (URL, m["slug"])}
+             for n, m in enumerate(posts, 1)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "FlowSite", "item": URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "인사이트", "item": URL + "/insights/"}]}]
     idx = HEAD.format(title="병원 유입 인사이트", desc="병원 검색·AI 노출에 관한 원장님의 질문을 매일 한 편씩 숫자와 출처로 답합니다.",
-                      ogtype="website", ogimg=ogimg(), canon=canon("/insights/"), ld="")
+                      ogtype="website", ogimg=ogimg(), canon=canon("/insights/"),
+                      ld=ld({"@context": "https://schema.org", "@graph": idx_graph}))
     idx += '<main><div class="wrap"><p class="crumb">INSIGHTS</p><h1>병원 유입 인사이트</h1><p class="answer">병원 검색·AI 노출에 관한 질문 하나를 매일 숫자와 출처로 답합니다.</p><div class="list">%s</div></div></main>\n' % "\n".join(map(card, posts)) + FOOT
     (PUB / "insights" / "index.html").write_text(idx, encoding="utf-8")
 
