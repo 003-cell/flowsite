@@ -12,8 +12,8 @@ HAN = re.compile("[가-힣]")
 HEAD = {
     "en": {
         "lang": "en", "locale": "en_US",
-        "title": "FlowSite 2.0 | The website era is over: a clinic traffic site with a contracted search-click target",
-        "desc": "FlowSite 2.0 by CloudHospital combines a clinic homepage, SEO, GEO and messenger consultation, and writes an annual search-click target (5,000 to 13,334) into the contract. If the target is missed, operation continues at no subscription fee until it is reached. Korea-market offering, from KRW 830,000 a month.",
+        "title": "FlowSite 2.0 | Clinic website with a contracted search-click target",
+        "desc": "FlowSite 2.0 combines a clinic homepage, SEO, GEO and messenger consultation, with an annual search-click target (5,000 to 13,334) written into the contract.",
         "kw": "FlowSite, clinic website Korea, hospital SEO, GEO, generative engine optimization, AI search optimization, clinic marketing Korea, CloudHospital",
         "ogt": "The website era is over. This is FlowSite.",
         "ogd": "We write the traffic target into the contract and keep operating free of charge until it is reached.",
